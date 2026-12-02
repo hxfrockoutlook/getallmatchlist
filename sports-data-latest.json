@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-03 00:21:43",
+  "updateTime": "2026-12-03 05:24:33",
   "data": [
     {
       "mgdbId": "120000598339",
@@ -178,11 +178,11 @@
       "nodes": [
         {
           "pID": "969940376",
-          "name": "2027FIBA男篮世预赛欧洲赛区K组小组赛全场集锦：克罗地亚vs荷兰"
+          "name": "全场集锦"
         },
         {
-          "pID": "969761228",
-          "name": "赛场原声"
+          "pID": "969940937",
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
@@ -991,7 +991,7 @@
       "mgdbId": "120000599216",
       "pID": "969079380",
       "title": "中国篮球放映室：辽宁vs广州",
-      "keyword": "12��01日14:00",
+      "keyword": "12月01��14:00",
       "sportItemId": "2",
       "matchStatus": "2",
       "matchField": "",
@@ -1002,7 +1002,7 @@
       "modifyTitle": "CBA经典赛事",
       "presenters": "蔡凯臣 曾令旭 裴优",
       "matchInfo": {
-        "time": "12��01日14:00"
+        "time": "12月01��14:00"
       },
       "nodes": [
         {
@@ -2572,6 +2572,10 @@
       },
       "nodes": [
         {
+          "pID": "969995004",
+          "name": "全场集锦"
+        },
+        {
           "pID": "969988378",
           "name": "全场回放（洪宇青）"
         }
@@ -2908,80 +2912,64 @@
     {
       "mgdbId": "120000602584",
       "pID": "969923739",
-      "title": "斯诺克英锦赛16进8轮次：马克·塞尔比vs常冰玉",
+      "title": "斯诺克英锦赛16进8轮次：马克·塞尔比4-6常冰玉",
       "keyword": "12月02日21:00",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/02/77VPRUEURB1E.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "马克·塞尔比vs常冰玉",
-      "modifyTitle": "斯诺克英锦赛16进8轮次：马克·塞尔比vs常冰玉",
+      "pkInfoTitle": "马克·塞尔比4-6常冰玉",
+      "modifyTitle": "斯诺克英锦赛16进8轮次：马克·塞尔比4-6常冰玉",
       "presenters": "乔迁 朱峰立 麦特威 杨江源",
       "matchInfo": {
         "time": "12月02日21:00"
       },
       "nodes": [
         {
-          "pID": "969923739",
-          "name": "演播室：乔迁 朱峰立"
+          "pID": "969997255",
+          "name": "【回放】马克·塞尔比4-6常冰玉（麦特威）"
         },
         {
-          "pID": "969923693",
-          "name": "粤语解说：麦特威"
+          "pID": "969998467",
+          "name": "【回放】马克·塞尔比4-6常冰玉 （杨江源）"
         },
         {
-          "pID": "969923800",
-          "name": "解说：杨江源"
-        },
-        {
-          "pID": "969809754",
-          "name": "AI智慧观赛"
-        },
-        {
-          "pID": "969809701",
-          "name": "现场原声"
-        },
-        {
-          "pID": "969809808",
-          "name": "同播1号桌"
+          "pID": "969997115",
+          "name": "【回放】马克·塞尔比4-6常冰玉（赛场原声）（50帧原画）"
         }
       ]
     },
     {
       "mgdbId": "120000602587",
-      "pID": "969923676",
-      "title": "斯诺克英锦赛16进8轮次：马克·威廉姆斯vs凯伦·威尔逊",
+      "pID": "969809701",
+      "title": "斯诺克英锦赛16进8轮次：马克·威廉姆斯6-4凯伦·威尔逊",
       "keyword": "12月02日21:00",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/02/77VPT4I41538.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "马克·威廉姆斯vs凯伦·威尔逊",
-      "modifyTitle": "斯诺克英锦赛16进8轮次：马克·威廉姆斯vs凯伦·威尔逊",
+      "pkInfoTitle": "马克·威廉姆斯6-4凯伦·威尔逊",
+      "modifyTitle": "斯诺克英锦赛16进8轮次：马克·威廉姆斯6-4凯伦·威尔逊",
       "presenters": "小罗",
       "matchInfo": {
         "time": "12月02日21:00"
       },
       "nodes": [
         {
-          "pID": "969923676",
-          "name": "解说：小罗"
+          "pID": "969995634",
+          "name": "【回放】马克·威廉姆斯vs凯伦·威尔逊（罗明阳）"
         },
         {
-          "pID": "969835900",
-          "name": "AI智慧观赛"
+          "pID": "969996741",
+          "name": "【回放】马克·威廉姆斯6-4凯伦·威尔逊（智慧观赛）"
         },
         {
-          "pID": "969809808",
-          "name": "现场原声"
-        },
-        {
-          "pID": "969809701",
-          "name": "同播2号桌"
+          "pID": "969996411",
+          "name": "【回放】马克·威廉姆斯6-4凯伦·威尔逊（赛场原声）"
         }
       ]
     },
@@ -3012,7 +3000,7 @@
       "title": "国际自盟场地自行车世锦赛-2",
       "keyword": "12月03日00:05",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "国际自盟场地自行车世锦赛",
       "padImg": "",
@@ -3036,7 +3024,7 @@
       "title": "斯诺克英锦赛16进8轮次：肖恩·墨菲vs巴里·霍金斯",
       "keyword": "12月03日03:00",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/02/77VPT56RIBUD.jpg",
@@ -3072,7 +3060,7 @@
       "title": "斯诺克英锦赛16进8轮次：罗尼·奥沙利文vs尼尔·罗伯逊",
       "keyword": "12月03日03:00",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/02/77VPT592HN4S.jpg",
@@ -3108,7 +3096,7 @@
       "title": "英超联赛",
       "keyword": "12月03日03:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "伊蒂哈德球场",
       "competitionName": "英超",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584155/993885_H169_sc.jpg",
@@ -3140,7 +3128,7 @@
       "title": "英超联赛",
       "keyword": "12月03日03:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "安菲尔德球场",
       "competitionName": "英超",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584156/902454_H169_sc.jpg",
@@ -3172,7 +3160,7 @@
       "title": "英超联赛",
       "keyword": "12月03日03:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "金斯顿通信球场",
       "competitionName": "英超",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584157/941497_H169_sc.jpg",
@@ -3204,7 +3192,7 @@
       "title": "英超联赛",
       "keyword": "12月03日03:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "斯坦福桥球场",
       "competitionName": "英超",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584159/865986_H169_sc.jpg",
@@ -3240,7 +3228,7 @@
       "title": "意大利杯1/8决赛",
       "keyword": "12月03日04:00",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "朱塞佩·西尼加利亚体育场",
       "competitionName": "意大利杯",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/01/77VP01K3S7TF.png",
@@ -3268,7 +3256,7 @@
       "title": "英超联赛",
       "keyword": "12月03日04:15",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "圣詹姆斯公园球场",
       "competitionName": "英超",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584154/314547_H169_sc.jpg",
@@ -3316,7 +3304,7 @@
       "title": "英超联赛",
       "keyword": "12月03日04:15",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "Gtech Community Stadium",
       "competitionName": "英超",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584160/934830_H169_sc.jpg",
@@ -3364,7 +3352,7 @@
       "title": "英超联赛",
       "keyword": "12月03日04:15",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "维拉公园球场",
       "competitionName": "英超",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584161/354330_H169_sc.jpg",
@@ -3396,7 +3384,7 @@
       "title": "英超联赛",
       "keyword": "12月03日04:15",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "迪恩考特球场",
       "competitionName": "英超",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584162/738617_H169_sc.jpg",
@@ -3432,7 +3420,7 @@
       "title": "西甲联赛",
       "keyword": "12月03日04:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "诺坎普球场",
       "competitionName": "西甲",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586046/534833_H169_sc.jpg",
@@ -4394,7 +4382,7 @@
       "padImg": "",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/c8067363-371e-49f9-8bdb-3e1a18ac0f7d.png",
       "pkInfoTitle": "中国篮球放映室：南京vs山东",
-      "modifyTitle": "CBA经典赛事",
+      "modifyTitle": "CBA经典赛��",
       "presenters": "邵化谦 丁伟",
       "matchInfo": {
         "time": "12月03日19:30"
@@ -7789,7 +7777,7 @@
     {
       "mgdbId": "120000596455",
       "pID": "968369714",
-      "title": "咪咕3x3厦门大区赛决赛",
+      "title": "咪咕3x3厦门大区赛决��",
       "keyword": "12月06日15:00",
       "sportItemId": "2",
       "matchStatus": "0",
