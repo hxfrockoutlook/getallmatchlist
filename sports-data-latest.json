@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-05 00:20:24",
+  "updateTime": "2026-12-05 05:24:40",
   "data": [
     {
       "mgdbId": "120000602585",
@@ -2588,34 +2588,6 @@
       ]
     },
     {
-      "mgdbId": "120000601899",
-      "pID": "969788373",
-      "title": "解锁播时任务 赢万份会员+限量周边",
-      "keyword": "12月04日17:10",
-      "sportItemId": "5",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "UFC格斗马拉松",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQQHUC4FGU.png",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/11/6/1000000004131061b3d9.png",
-      "pkInfoTitle": "解锁播时任务 赢万份会员+限量周边",
-      "modifyTitle": "UFC格斗马拉松：解锁播时任务 万份会员+限量周边送不停",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月04日17:10"
-      },
-      "nodes": [
-        {
-          "pID": "969788373",
-          "name": "格斗马拉松"
-        },
-        {
-          "pID": "969324404",
-          "name": "薅羊毛攻略"
-        }
-      ]
-    },
-    {
       "mgdbId": "120000602260",
       "pID": "970061319",
       "title": "日本迎九连胜 韩国8-5法国晋级半决赛",
@@ -2971,7 +2943,7 @@
     },
     {
       "mgdbId": "120000603477",
-      "pID": "970023451",
+      "pID": "970067841",
       "title": "广东92-80深圳",
       "keyword": "12月04日19:30",
       "sportItemId": "2",
@@ -2988,8 +2960,8 @@
       },
       "nodes": [
         {
-          "pID": "970023451",
-          "name": "赛场原声"
+          "pID": "970067841",
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
@@ -3004,7 +2976,7 @@
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRNL8HHQ95.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
-      "pkInfoTitle": "江苏肯帝亚vs四川锦城",
+      "pkInfoTitle": "江苏肯��亚vs四川锦城",
       "modifyTitle": "CBA常规赛第9轮",
       "presenters": "刘圳展",
       "matchInfo": {
@@ -3404,6 +3376,14 @@
       },
       "nodes": [
         {
+          "pID": "970068132",
+          "name": "全场回放"
+        },
+        {
+          "pID": "970068193",
+          "name": "全场回放"
+        },
+        {
           "pID": "970065823",
           "name": "全场集锦"
         }
@@ -3411,7 +3391,7 @@
     },
     {
       "mgdbId": "120000603448",
-      "pID": "970022917",
+      "pID": "970067670",
       "title": "辽宁90-86吉林",
       "keyword": "12月04日20:00",
       "sportItemId": "2",
@@ -3428,8 +3408,8 @@
       },
       "nodes": [
         {
-          "pID": "970022917",
-          "name": "赛场原声"
+          "pID": "970067670",
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
@@ -3452,51 +3432,47 @@
       },
       "nodes": [
         {
-          "pID": "970023061",
-          "name": "赛场原声"
+          "pID": "970067991",
+          "name": "26/27赛季CBDL永城赛区第1轮全场回放：宁波vs福建（赛场原声）"
         }
       ]
     },
     {
       "mgdbId": "120000602592",
       "pID": "970043569",
-      "title": "斯诺克英锦赛1/4决赛：罗尼·奥沙利文 vs 贾德·特鲁姆普",
+      "title": "斯诺克英锦赛1/4决赛：罗尼·奥沙利文 4-6 贾德·特鲁姆普",
       "keyword": "12月04日21:00",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRNSB79J7K.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "罗尼·奥沙利文 vs 贾德·特鲁姆普",
-      "modifyTitle": "斯诺克英锦赛1/4决赛：罗尼·奥沙利文 vs 贾德·特鲁姆普",
+      "pkInfoTitle": "罗尼·奥沙利文 4-6 贾德·特鲁姆普",
+      "modifyTitle": "斯诺克英锦赛1/4决赛：罗尼·奥沙利文 4-6 贾德·特鲁姆普",
       "presenters": "小罗",
       "matchInfo": {
         "time": "12月04日21:00"
       },
       "nodes": [
         {
-          "pID": "970043569",
-          "name": "解说：小罗"
+          "pID": "970068164",
+          "name": "26/27赛季斯诺克英锦赛1/4决赛回放：罗尼·奥沙利文4-6贾德·特鲁姆普（罗明阳）"
         },
         {
-          "pID": "970034115",
-          "name": "AI智慧观赛"
+          "pID": "970068556",
+          "name": "26/27赛季斯诺克英锦赛1/4决赛回放：罗尼·奥沙利文4-6贾德·特鲁姆普（赛场原声）"
         },
         {
-          "pID": "969810427",
-          "name": "现场原声"
-        },
-        {
-          "pID": "969810368",
-          "name": "同播2号桌"
+          "pID": "970068562",
+          "name": "26/27赛季斯诺克英锦赛1/4决赛回放：罗尼·奥沙利文4-6贾德·特鲁姆普（AI智慧观赛）"
         }
       ]
     },
     {
       "mgdbId": "120000602593",
       "pID": "969951262",
-      "title": "斯诺克英锦赛1/4决赛：常冰玉 vs 马克·威廉姆斯",
+      "title": "斯诺克英锦赛1/4决赛：常冰玉 6-0 马克·威廉姆斯",
       "keyword": "12月04日21:00",
       "sportItemId": "8",
       "matchStatus": "2",
@@ -3504,8 +3480,8 @@
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRLK7DT5SF.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "常冰玉 vs 马克·威廉姆斯",
-      "modifyTitle": "斯诺克英锦赛1/4决赛：常冰玉 vs 马克·威廉姆斯",
+      "pkInfoTitle": "常冰玉 6-0 马克·威廉姆斯",
+      "modifyTitle": "斯诺克英锦赛1/4决赛：常冰玉 6-0 马克·威廉姆斯",
       "presenters": "秦正 庞卫国 麦特威 柏林",
       "matchInfo": {
         "time": "12月04日21:00"
@@ -3513,30 +3489,38 @@
       "nodes": [
         {
           "pID": "970067420",
-          "name": "26/27赛季斯诺克英锦赛1/4决赛回放：常冰玉6-0马克·威廉姆斯（秦正、庞卫国）（50帧原画）"
+          "name": "【回放】常冰玉6-0马克·威廉姆斯（秦正、庞卫国）（50帧原画）"
         },
         {
           "pID": "970067449",
-          "name": "26/27赛季斯诺克英锦赛1/4决赛回放：常冰玉6-0马克·威廉姆斯（麦特威）"
+          "name": "【回放】常冰玉6-0马克·威廉姆斯（麦特威）"
         },
         {
           "pID": "970067480",
-          "name": "26/27赛季斯诺克英锦赛1/4决赛回放：常冰玉6-0马克·威廉姆斯（柏林）"
+          "name": "【回放】常冰玉6-0马克·威廉姆斯（柏林）"
+        },
+        {
+          "pID": "970067983",
+          "name": "26/27赛季斯诺克英锦赛1/4决赛回放：常冰玉6-0马克·威廉姆斯（AI智慧观赛）"
+        },
+        {
+          "pID": "970067989",
+          "name": "26/27赛季斯诺克英锦赛1/4决赛回放：常冰玉6-0马克·威廉姆斯（赛场原声）"
         }
       ]
     },
     {
       "mgdbId": "120000596331",
       "pID": "969951470",
-      "title": "ONE周五格斗夜181：佩桑万VS宗霍",
+      "title": "佩桑万豪取三连胜 布仁侬KO克里恩",
       "keyword": "12月04日21:30",
       "sportItemId": "5",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "ONE冠军赛",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRLCAC99K3.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/7/16/1000000015101065ca9b.png",
-      "pkInfoTitle": "ONE周五格斗夜181：佩桑万VS宗霍",
+      "pkInfoTitle": "佩桑万豪取三连胜 布仁侬KO克里恩",
       "modifyTitle": "ONE周五格斗夜181：佩桑万VS宗霍",
       "presenters": "李威蓄",
       "matchInfo": {
@@ -3544,12 +3528,52 @@
       },
       "nodes": [
         {
-          "pID": "969951470",
-          "name": "李威蓄"
+          "pID": "970067665",
+          "name": "全场终结集锦"
         },
         {
-          "pID": "969951458",
-          "name": "英文原声"
+          "pID": "970067968",
+          "name": "全场回放（李威蓄）"
+        },
+        {
+          "pID": "970068259",
+          "name": "全场回放（英文原声）"
+        },
+        {
+          "pID": "970067694",
+          "name": "佩桑万VS宗霍"
+        },
+        {
+          "pID": "970066886",
+          "name": "阿努松勒VS佩奇素攀"
+        },
+        {
+          "pID": "970066894",
+          "name": "贡皮卡VS兹瓦嫩贝格"
+        },
+        {
+          "pID": "970066356",
+          "name": "布仁侬VS克里恩"
+        },
+        {
+          "pID": "970065958",
+          "name": "阿克塞尔松VS胡别若夫"
+        },
+        {
+          "pID": "970065653",
+          "name": "古曼通VS伯克班"
+        },
+        {
+          "pID": "970065141",
+          "name": "马尔克斯VS马约尔加"
+        },
+        {
+          "pID": "970064732",
+          "name": "萨赫拉吉VS吉田晄成"
+        },
+        {
+          "pID": "970068415",
+          "name": "ONE周五格斗夜181全场回放（赛场原声）"
         }
       ]
     },
@@ -3559,7 +3583,7 @@
       "title": "Zuffa拳击第14期：麦肯纳VS阿列克谢耶夫斯",
       "keyword": "12月04日21:30",
       "sportItemId": "5",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "Zuffa拳击",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQP19EL15O.jpg",
@@ -3572,12 +3596,44 @@
       },
       "nodes": [
         {
-          "pID": "969951388",
-          "name": "王琰博"
+          "pID": "970070737",
+          "name": "【全场终结集锦】"
         },
         {
-          "pID": "969951374",
-          "name": "英文原声"
+          "pID": "970070780",
+          "name": "麦肯纳VS阿列克谢耶夫斯"
+        },
+        {
+          "pID": "970068601",
+          "name": "马西VS塔比蒂"
+        },
+        {
+          "pID": "970068484",
+          "name": "切利VS哈特"
+        },
+        {
+          "pID": "970068228",
+          "name": "罗奇基VS恩坦布韦"
+        },
+        {
+          "pID": "970067843",
+          "name": "阿尼玛肖恩VS克利里"
+        },
+        {
+          "pID": "970067456",
+          "name": "西连科VS马丁"
+        },
+        {
+          "pID": "970065950",
+          "name": "阿瓦吉VS塞瓦卢"
+        },
+        {
+          "pID": "970065524",
+          "name": "塔利VS门迪"
+        },
+        {
+          "pID": "970064683",
+          "name": "阿尔穆瓦拉德VS韦尔穆鲁甘"
         }
       ]
     },
@@ -3608,7 +3664,7 @@
       "title": "斯诺克英锦赛1/4决赛：肖恩·墨菲 vs 吴宜泽",
       "keyword": "12月05日03:00",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRNMQM8D44.jpg",
@@ -3644,7 +3700,7 @@
       "title": "斯诺克英锦赛1/4决赛：张安达 vs 马克·艾伦",
       "keyword": "12月05日03:00",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/04/77VRNN42A21A.jpg",
@@ -3680,7 +3736,7 @@
       "title": "德甲联赛",
       "keyword": "12月05日03:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "慕尼黑竞技场",
       "competitionName": "德甲",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000588129/331645_H169_sc.jpg",
@@ -3716,7 +3772,7 @@
       "title": "足总杯第二轮",
       "keyword": "12月05日03:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "The Wyatt Homes Stadium",
       "competitionName": "足总杯",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000600782/202612042122_639416_H169_1080.webp",
@@ -3748,7 +3804,7 @@
       "title": "法甲联赛",
       "keyword": "12月05日03:45",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "Stadium de Toulouse",
       "competitionName": "法甲",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584430/882319_H169_sc.jpg",
@@ -3784,7 +3840,7 @@
       "title": "意甲联赛",
       "keyword": "12月05日03:45",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "达尔阿拉球场",
       "competitionName": "意甲",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQOD323U5U.png",
@@ -3816,7 +3872,7 @@
       "title": "西甲联赛",
       "keyword": "12月05日04:00",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "门迪佐洛萨球场",
       "competitionName": "西甲",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586108/229370_H169_sc.jpg",
@@ -3903,6 +3959,34 @@
       ]
     },
     {
+      "mgdbId": "120000601899",
+      "pID": "969788373",
+      "title": "解锁播时任务 赢万份会员+限量周边",
+      "keyword": "12月05日08:00",
+      "sportItemId": "5",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "UFC格斗马拉松",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQQHUC4FGU.png",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/11/6/1000000004131061b3d9.png",
+      "pkInfoTitle": "解锁播时任务 赢万份会员+限量周边",
+      "modifyTitle": "UFC格斗马拉松：解锁播时任务 万份会员+限量周边送不停",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月05日08:00"
+      },
+      "nodes": [
+        {
+          "pID": "969788373",
+          "name": "格斗马拉松"
+        },
+        {
+          "pID": "969324404",
+          "name": "薅羊毛攻略"
+        }
+      ]
+    },
+    {
       "mgdbId": "300000002637",
       "pID": "969920754",
       "title": "咪咕体育日报 第262期",
@@ -3931,7 +4015,7 @@
       "matchStatus": "0",
       "matchField": "",
       "competitionName": "国际乒联混合团体世界杯",
-      "padImg": "",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/05/77VSLHVSLKM1.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/12/2/1000000011421062e5c0.png",
       "pkInfoTitle": "第七日热身区",
       "modifyTitle": "成都国际乒联混合团体世界杯第七日热身区",
@@ -5093,6 +5177,34 @@
       ]
     },
     {
+      "mgdbId": "120000602596",
+      "pID": "969810626",
+      "title": "斯诺克英锦赛半决赛",
+      "keyword": "12月05日20:00",
+      "sportItemId": "8",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "斯诺克",
+      "padImg": "",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
+      "pkInfoTitle": "常冰玉VS特鲁姆普",
+      "modifyTitle": "斯诺克英锦赛半决赛",
+      "presenters": "秦正 庞卫国 苏小玎",
+      "matchInfo": {
+        "time": "12月05日20:00"
+      },
+      "nodes": [
+        {
+          "pID": "969951229",
+          "name": "秦正 庞卫国 苏小玎"
+        },
+        {
+          "pID": "970019626",
+          "name": "苏小玎"
+        }
+      ]
+    },
+    {
       "mgdbId": "120000603450",
       "pID": "970022945",
       "title": "天津vs辽宁",
@@ -5221,34 +5333,6 @@
         {
           "pID": "970050511",
           "name": "智能解说"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000602596",
-      "pID": "969810626",
-      "title": "斯诺克英锦赛半决赛晚场",
-      "keyword": "12月05日21:00",
-      "sportItemId": "8",
-      "matchStatus": "0",
-      "matchField": "",
-      "competitionName": "斯诺克",
-      "padImg": "",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "斯诺克英锦赛半决赛晚场",
-      "modifyTitle": "斯诺克英锦赛半决赛",
-      "presenters": "秦正 庞卫国 苏小玎",
-      "matchInfo": {
-        "time": "12月05日21:00"
-      },
-      "nodes": [
-        {
-          "pID": "969951229",
-          "name": "秦正 庞卫国 苏小玎"
-        },
-        {
-          "pID": "970019626",
-          "name": "苏小玎"
         }
       ]
     },
@@ -5717,6 +5801,10 @@
         {
           "pID": "970010234",
           "name": "英文原声"
+        },
+        {
+          "pID": "970010234",
+          "name": "英��原声"
         }
       ]
     },
@@ -7258,6 +7346,34 @@
       ]
     },
     {
+      "mgdbId": "120000602598",
+      "pID": "969810770",
+      "title": "英锦赛决赛",
+      "keyword": "12月06日20:00",
+      "sportItemId": "8",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "斯诺克",
+      "padImg": "",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
+      "pkInfoTitle": "英锦赛决赛",
+      "modifyTitle": "斯诺克英锦赛决赛",
+      "presenters": "秦正 庞卫国 苏小玎",
+      "matchInfo": {
+        "time": "12月06日20:00"
+      },
+      "nodes": [
+        {
+          "pID": "969951212",
+          "name": "秦正 庞卫国 苏小玎"
+        },
+        {
+          "pID": "970019652",
+          "name": "苏小玎"
+        }
+      ]
+    },
+    {
       "mgdbId": "120000603452",
       "pID": "970023005",
       "title": "辽宁vs北京",
@@ -7362,34 +7478,6 @@
         {
           "pID": "970010485",
           "name": "赛场原声"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000602598",
-      "pID": "969810770",
-      "title": "英锦赛决赛",
-      "keyword": "12月06日21:00",
-      "sportItemId": "8",
-      "matchStatus": "0",
-      "matchField": "",
-      "competitionName": "斯诺克",
-      "padImg": "",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "英锦赛决赛",
-      "modifyTitle": "斯诺克英锦赛决赛",
-      "presenters": "秦正 庞卫国 苏小玎",
-      "matchInfo": {
-        "time": "12月06日21:00"
-      },
-      "nodes": [
-        {
-          "pID": "969951212",
-          "name": "秦正 庞卫国 苏小玎"
-        },
-        {
-          "pID": "970019652",
-          "name": "苏小玎"
         }
       ]
     },
@@ -7585,7 +7673,7 @@
       "sportItemId": "1",
       "matchStatus": "0",
       "matchField": "亚历山德拉球场",
-      "competitionName": "���总杯",
+      "competitionName": "足总杯",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000600783/202612042116_519369_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2025/1/10/1000000004951064ccd7.png",
       "pkInfoTitle": "克鲁 vs 普利茅斯",
@@ -8427,7 +8515,7 @@
       "competitionName": "WCBA",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000600502/202611091836_765854_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png",
-      "pkInfoTitle": "上海浦发银行 VS 石家庄英励",
+      "pkInfoTitle": "上海浦发银行 VS 石家��英励",
       "modifyTitle": "WCBA常规赛A组",
       "presenters": "",
       "matchInfo": {
@@ -9578,7 +9666,7 @@
     {
       "mgdbId": "120000590378",
       "pID": "970014582",
-      "title": "亚冠精英联赛阶段",
+      "title": "亚冠精英联赛阶��",
       "keyword": "12月09日00:00",
       "sportItemId": "1",
       "matchStatus": "0",
