@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-06 00:19:56",
+  "updateTime": "2026-12-06 05:24:10",
   "data": [
     {
       "mgdbId": "120000602590",
@@ -2174,6 +2174,10 @@
         {
           "pID": "970089962",
           "name": "全场回放（二）"
+        },
+        {
+          "pID": "970102918",
+          "name": "全场回放（三）"
         }
       ]
     },
@@ -2406,6 +2410,22 @@
         {
           "pID": "970089778",
           "name": "2026江湖狂想·咪咕自制垂钓揭幕战上篇·两队相争全场回放（赛场原声）（一）#江湖狂想"
+        },
+        {
+          "pID": "970101994",
+          "name": "2026江湖狂想·咪咕自制垂钓揭幕战上篇·两队相争全场回放（赛场原声）（三）#江湖狂想"
+        },
+        {
+          "pID": "970102412",
+          "name": "2026江湖狂想·咪咕自制垂钓揭幕战上篇·两队相争全场回放（官方解说）（三）#江湖狂想"
+        },
+        {
+          "pID": "970107143",
+          "name": "2026江湖狂想·咪咕自制垂钓揭幕战上篇·两队相争全场回放（赛场原声）（二）#江湖狂想"
+        },
+        {
+          "pID": "970108217",
+          "name": "2026江湖狂想·咪咕自制垂钓揭幕战上篇·两队相争全场回放（官方解说）（二）#江湖狂想"
         }
       ]
     },
@@ -2800,8 +2820,8 @@
       },
       "nodes": [
         {
-          "pID": "969735345",
-          "name": "赛场原声"
+          "pID": "970104465",
+          "name": "全场回放"
         }
       ]
     },
@@ -2824,8 +2844,8 @@
       },
       "nodes": [
         {
-          "pID": "969735389",
-          "name": "赛场原声"
+          "pID": "970102063",
+          "name": "全场回放"
         }
       ]
     },
@@ -2957,7 +2977,7 @@
         },
         {
           "pID": "970093209",
-          "name": "赵起起VS周大伟"
+          "name": "���起起VS周大伟"
         },
         {
           "pID": "970092570",
@@ -2974,6 +2994,10 @@
         {
           "pID": "970091823",
           "name": "努尔波力VS吉保土拉"
+        },
+        {
+          "pID": "970104192",
+          "name": "JCK战觉城进阶之路第8期全场回放（官方解说）"
         }
       ]
     },
@@ -3048,12 +3072,12 @@
           "name": "全场集锦"
         },
         {
-          "pID": "970098635",
-          "name": "全场回放（赛场原声）"
+          "pID": "970098973",
+          "name": "全场回放（官方解说）"
         },
         {
-          "pID": "970098973",
-          "name": "全场回放"
+          "pID": "970098635",
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
@@ -3104,8 +3128,8 @@
       },
       "nodes": [
         {
-          "pID": "969912607",
-          "name": "赛场原声"
+          "pID": "970105032",
+          "name": "2026浙江省城市篮球联赛小组赛第14轮全场回放：海宁VS诸暨（赛场原声）"
         }
       ]
     },
@@ -3128,8 +3152,8 @@
       },
       "nodes": [
         {
-          "pID": "969912621",
-          "name": "赛场原声"
+          "pID": "970104704",
+          "name": "2026浙江省城市篮球联赛小组赛第14轮全场回放：宁海VS金华（赛场原声）"
         }
       ]
     },
@@ -3152,8 +3176,8 @@
       },
       "nodes": [
         {
-          "pID": "969912640",
-          "name": "赛场原声"
+          "pID": "970104745",
+          "name": "2026浙江省城市篮球联赛小组赛第14轮全场回放：衢州VS玉环（赛场原声）"
         }
       ]
     },
@@ -3252,6 +3276,10 @@
           "name": "全场回放（刘芳宇）"
         },
         {
+          "pID": "970102956",
+          "name": "全场回放（赛场原声）"
+        },
+        {
           "pID": "970097473",
           "name": "全场精华"
         },
@@ -3306,6 +3334,10 @@
         {
           "pID": "970096813",
           "name": "全场回放（侯向锋）"
+        },
+        {
+          "pID": "970102125",
+          "name": "全场回放（赛场原声）"
         },
         {
           "pID": "970096910",
@@ -3432,8 +3464,8 @@
       },
       "nodes": [
         {
-          "pID": "969913935",
-          "name": "赛场原声"
+          "pID": "970102602",
+          "name": "全场回放"
         }
       ]
     },
@@ -3504,8 +3536,8 @@
       },
       "nodes": [
         {
-          "pID": "969913992",
-          "name": "赛场原声"
+          "pID": "970101988",
+          "name": "全场回放"
         }
       ]
     },
@@ -3528,64 +3560,48 @@
       },
       "nodes": [
         {
-          "pID": "969913122",
-          "name": "赛场原声"
+          "pID": "970103650",
+          "name": "全场回放"
         }
       ]
     },
     {
       "mgdbId": "120000602596",
       "pID": "969951229",
-      "title": "斯诺克英锦赛半决赛：常冰玉 vs 特鲁姆普",
+      "title": "斯诺克英锦赛半决赛：常冰玉 4-6 特鲁姆普",
       "keyword": "12月05日20:00",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/05/77VSJ6C8FL97.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "常冰玉 vs 特鲁姆普",
-      "modifyTitle": "斯诺克英锦赛半决赛：常冰玉 vs 特鲁姆普",
+      "pkInfoTitle": "常冰玉 4-6 特鲁姆普",
+      "modifyTitle": "斯诺克英锦赛半决赛：常冰玉 4-6 特鲁姆普",
       "presenters": "秦正 庞卫国 苏小玎 麦特威 柏林",
       "matchInfo": {
         "time": "12月05日20:00"
       },
       "nodes": [
         {
-          "pID": "969951229",
-          "name": "演播室：秦正 庞卫国 苏小玎"
+          "pID": "970106719",
+          "name": "26/27赛季斯诺克英锦赛半决赛回放：常冰玉4-6特鲁姆普（麦特威）"
         },
         {
-          "pID": "970077901",
-          "name": "粤语解说：麦特威"
+          "pID": "970106733",
+          "name": "26/27赛季斯诺克英锦赛半决赛回放：常冰玉4-6特鲁姆普（柏林）"
         },
         {
-          "pID": "970077876",
-          "name": "解说：柏林"
+          "pID": "970106985",
+          "name": "26/27赛季斯诺克英锦赛半决赛回放：常冰玉4-6特鲁姆普（秦正、庞卫国、苏小玎）（50帧原画）"
         },
         {
-          "pID": "970033855",
-          "name": "AI智慧观赛"
+          "pID": "970108746",
+          "name": "26/27赛季斯诺克英锦赛半决赛回放：常冰玉4-6特鲁姆普（赛场原声）"
         },
         {
-          "pID": "969810626",
-          "name": "现场原声"
-        },
-        {
-          "pID": "970085367",
-          "name": "第7日五佳球"
-        },
-        {
-          "pID": "970080250",
-          "name": "全景斯诺克"
-        },
-        {
-          "pID": "969813876",
-          "name": "斯诺克奇葩说"
-        },
-        {
-          "pID": "970019626",
-          "name": "明星视角：苏小玎"
+          "pID": "970109708",
+          "name": "26/27赛季斯诺克英锦赛半决赛回放：常冰玉4-6特鲁姆普（AI智慧观赛）"
         }
       ]
     },
@@ -3609,7 +3625,7 @@
       "nodes": [
         {
           "pID": "970100468",
-          "name": "26/27赛季CBDL海城赛区第2轮全场回放：天津vs辽宁（赛场原声）"
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
@@ -3632,8 +3648,8 @@
       },
       "nodes": [
         {
-          "pID": "970023119",
-          "name": "赛场原声"
+          "pID": "970108634",
+          "name": "26/27赛季CBDL永城赛区第2轮全场回放：浙证vs上海（赛场原声）"
         }
       ]
     },
@@ -3646,7 +3662,7 @@
       "matchStatus": "2",
       "matchField": "斯坦福桥球场",
       "competitionName": "英超",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584149/173673_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584149/418575_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png",
       "pkInfoTitle": "切尔西 vs 利物浦",
       "modifyTitle": "英超联赛",
@@ -3668,8 +3684,16 @@
           "name": "全场回放（詹俊、张路、李子琪）"
         },
         {
+          "pID": "970102189",
+          "name": "全场回放（娄一晨、刘越）"
+        },
+        {
           "pID": "970098870",
           "name": "全场回放（陈渤胄）"
+        },
+        {
+          "pID": "970102859",
+          "name": "全场回放（陆毅隽、何辉）"
         },
         {
           "pID": "970099058",
@@ -3678,34 +3702,6 @@
         {
           "pID": "970099043",
           "name": "全场回放（AI智慧观赛）"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000601899",
-      "pID": "969788373",
-      "title": "解锁播时任务 赢万份会员+限量周边",
-      "keyword": "12月05日20:50",
-      "sportItemId": "5",
-      "matchStatus": "1",
-      "matchField": "",
-      "competitionName": "UFC格斗马拉松",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQQHUC4FGU.png",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/11/6/1000000004131061b3d9.png",
-      "pkInfoTitle": "解锁播时任务 赢万份会员+限量周边",
-      "modifyTitle": "UFC格斗马拉松：解锁播时任务 万份会员+限量周边送不停",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月05日20:50"
-      },
-      "nodes": [
-        {
-          "pID": "969788373",
-          "name": "格斗马拉松"
-        },
-        {
-          "pID": "969324404",
-          "name": "薅羊毛攻略"
         }
       ]
     },
@@ -3734,10 +3730,6 @@
         {
           "pID": "970099514",
           "name": "全场回放（周楚雄）"
-        },
-        {
-          "pID": "970099843",
-          "name": "全场回放"
         }
       ]
     },
@@ -3760,12 +3752,12 @@
       },
       "nodes": [
         {
-          "pID": "970011273",
-          "name": "谭逸雄"
+          "pID": "970102464",
+          "name": "全场集锦"
         },
         {
-          "pID": "970011042",
-          "name": "赛场原声"
+          "pID": "970102652",
+          "name": "全场回放（谭逸雄）"
         }
       ]
     },
@@ -3796,10 +3788,10 @@
       "title": "德甲联赛",
       "keyword": "12月05日22:30",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "老林务所畔体育场",
       "competitionName": "德甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000588123/416048_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000588123/308764_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/610655860.png",
       "pkInfoTitle": "柏林联合 vs 汉堡",
       "modifyTitle": "德甲联赛",
@@ -3809,12 +3801,12 @@
       },
       "nodes": [
         {
-          "pID": "970010410",
-          "name": "赵宇"
+          "pID": "970103959",
+          "name": "全场集锦"
         },
         {
-          "pID": "970010375",
-          "name": "赛场原声"
+          "pID": "970103001",
+          "name": "全场回放（赵宇）"
         }
       ]
     },
@@ -3824,10 +3816,10 @@
       "title": "德甲联赛",
       "keyword": "12月05日22:30",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "奥格斯堡球场",
       "competitionName": "德甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000588124/681845_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000588124/825940_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/610655860.png",
       "pkInfoTitle": "奥格斯堡 vs 科隆",
       "modifyTitle": "德甲联赛",
@@ -3837,12 +3829,12 @@
       },
       "nodes": [
         {
-          "pID": "970010351",
-          "name": "刘洪新"
+          "pID": "970103933",
+          "name": "全场集锦"
         },
         {
-          "pID": "970010315",
-          "name": "赛场原声"
+          "pID": "970103352",
+          "name": "全场回放（刘洪新）"
         }
       ]
     },
@@ -3852,10 +3844,10 @@
       "title": "德甲联赛",
       "keyword": "12月05日22:30",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "Europa-Park Stadion",
       "competitionName": "德甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000588126/923639_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000588126/894774_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/610655860.png",
       "pkInfoTitle": "弗赖堡 vs 霍芬海姆",
       "modifyTitle": "德甲联赛",
@@ -3865,12 +3857,12 @@
       },
       "nodes": [
         {
-          "pID": "970010283",
-          "name": "马延峰"
+          "pID": "970102746",
+          "name": "全场集锦"
         },
         {
-          "pID": "970010254",
-          "name": "赛场原声"
+          "pID": "970102961",
+          "name": "全场回放（马延峰）"
         }
       ]
     },
@@ -3880,10 +3872,10 @@
       "title": "德甲联赛",
       "keyword": "12月05日22:30",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "拜尔竞技场",
       "competitionName": "德甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000588127/554447_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/06/77VTIN8E3MOR.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/610655860.png",
       "pkInfoTitle": "勒沃库森 vs 门兴格拉德巴赫",
       "modifyTitle": "德甲联赛",
@@ -3893,12 +3885,12 @@
       },
       "nodes": [
         {
-          "pID": "970010221",
-          "name": "吴子越"
+          "pID": "970104003",
+          "name": "全场集锦"
         },
         {
-          "pID": "970010162",
-          "name": "赛场原声"
+          "pID": "970102847",
+          "name": "全场回放（吴子越）"
         }
       ]
     },
@@ -3908,10 +3900,10 @@
       "title": "德甲联赛",
       "keyword": "12月05日22:30",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "莱比锡体育场",
       "competitionName": "德甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000588128/411219_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/06/77VTIN030C7K.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/610655860.png",
       "pkInfoTitle": "RB莱比锡 vs 美因茨",
       "modifyTitle": "德甲联赛",
@@ -3921,12 +3913,16 @@
       },
       "nodes": [
         {
-          "pID": "970010104",
-          "name": "刘洋"
+          "pID": "970104693",
+          "name": "全场集锦"
         },
         {
-          "pID": "970010069",
-          "name": "赛场原声"
+          "pID": "970107341",
+          "name": "全场回放（刘洋）"
+        },
+        {
+          "pID": "970109623",
+          "name": "全场回放"
         }
       ]
     },
@@ -3936,10 +3932,10 @@
       "title": "英超联赛",
       "keyword": "12月05日23:00",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "艾兰路球场",
       "competitionName": "英超",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584147/922110_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584147/346957_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png",
       "pkInfoTitle": "利兹联 vs 伊普斯维奇",
       "modifyTitle": "英超联赛",
@@ -3949,16 +3945,12 @@
       },
       "nodes": [
         {
-          "pID": "970011153",
-          "name": "刘焕"
+          "pID": "970104343",
+          "name": "全场集锦"
         },
         {
-          "pID": "970011171",
-          "name": "英文原声"
-        },
-        {
-          "pID": "970011185",
-          "name": "赛场原声"
+          "pID": "970104038",
+          "name": "全场回放（刘焕）"
         }
       ]
     },
@@ -3968,10 +3960,10 @@
       "title": "英超联赛",
       "keyword": "12月05日23:00",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "维拉公园球场",
       "competitionName": "英超",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584151/149888_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584151/143331_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png",
       "pkInfoTitle": "阿斯顿维拉 vs 水晶宫",
       "modifyTitle": "英超联赛",
@@ -3981,16 +3973,12 @@
       },
       "nodes": [
         {
-          "pID": "970009933",
-          "name": "黄航"
+          "pID": "970104246",
+          "name": "全场集锦"
         },
         {
-          "pID": "970009970",
-          "name": "英文原声"
-        },
-        {
-          "pID": "970010006",
-          "name": "赛场原声"
+          "pID": "970105888",
+          "name": "全场回放（黄航）"
         }
       ]
     },
@@ -4000,10 +3988,10 @@
       "title": "英超联赛",
       "keyword": "12月05日23:00",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "迪恩考特球场",
       "competitionName": "英超",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584152/276919_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584152/406022_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png",
       "pkInfoTitle": "伯恩茅斯 vs 赫尔城",
       "modifyTitle": "英超联赛",
@@ -4013,16 +4001,16 @@
       },
       "nodes": [
         {
-          "pID": "970010306",
-          "name": "郭灿亮"
+          "pID": "970104263",
+          "name": "全场集锦"
         },
         {
-          "pID": "970010336",
-          "name": "英文原声"
+          "pID": "970104169",
+          "name": "全场回放（郭灿亮）"
         },
         {
-          "pID": "970010834",
-          "name": "赛场原声"
+          "pID": "970108455",
+          "name": "全场回放"
         }
       ]
     },
@@ -4064,10 +4052,10 @@
       "title": "西甲联赛",
       "keyword": "12月05日23:15",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "巴列卡斯球场",
       "competitionName": "西甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586102/814492_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586102/860027_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/4/1/410606c8a.png",
       "pkInfoTitle": "巴列卡诺 vs 莱万特",
       "modifyTitle": "西甲联赛",
@@ -4077,12 +4065,12 @@
       },
       "nodes": [
         {
-          "pID": "970010139",
-          "name": "梁祥宇"
+          "pID": "970104480",
+          "name": "全场集锦"
         },
         {
-          "pID": "970010210",
-          "name": "赛场原声"
+          "pID": "970105437",
+          "name": "全场回放（梁祥宇）"
         }
       ]
     },
@@ -4092,10 +4080,10 @@
       "title": "法甲联赛",
       "keyword": "12月06日00:15",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "莫鲁瓦球场",
       "competitionName": "法甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584435/274562_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584435/576924_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/4/1/9106077d9.png",
       "pkInfoTitle": "里尔 vs 欧塞尔",
       "modifyTitle": "法甲联赛",
@@ -4105,12 +4093,12 @@
       },
       "nodes": [
         {
-          "pID": "970009873",
-          "name": "盛斌"
+          "pID": "970107899",
+          "name": "全场集锦"
         },
         {
-          "pID": "970009918",
-          "name": "赛场原声"
+          "pID": "970106493",
+          "name": "全场回放（盛斌）"
         }
       ]
     },
@@ -4120,10 +4108,10 @@
       "title": "英超联赛",
       "keyword": "12月06日00:35",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "老特拉福德球场",
       "competitionName": "英超",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584146/688956_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/06/77VTFQ72JA2G.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png",
       "pkInfoTitle": "曼联 vs 考文垂",
       "modifyTitle": "英超联赛",
@@ -4133,28 +4121,28 @@
       },
       "nodes": [
         {
-          "pID": "970011268",
-          "name": "孙雨轩 颜强 程思钦"
+          "pID": "970109449",
+          "name": "超长版集锦"
         },
         {
-          "pID": "970011344",
-          "name": "赛场原声"
+          "pID": "970109403",
+          "name": "全场集锦"
         },
         {
-          "pID": "970011307",
-          "name": "夏景俊 任锴"
+          "pID": "970107909",
+          "name": "全场回放（孙雨轩、颜强、程思钦）"
         },
         {
-          "pID": "970012357",
-          "name": "智能字幕"
+          "pID": "970107663",
+          "name": "全场回放（AI智慧观赛）"
         },
         {
-          "pID": "970011320",
-          "name": "英文原声"
+          "pID": "970110423",
+          "name": "全场回放（夏景俊、任锴）"
         },
         {
-          "pID": "970050525",
-          "name": "智能解说"
+          "pID": "970110593",
+          "name": "全场回放"
         }
       ]
     },
@@ -4164,10 +4152,10 @@
       "title": "意甲联赛",
       "keyword": "12月06日01:00",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "2",
       "matchField": "贝尼托·斯蒂尔佩体育场",
       "competitionName": "意甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQODUQPLBJ.png",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584769/211665_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png",
       "pkInfoTitle": "佛罗西诺内 vs 国际米兰",
       "modifyTitle": "意甲联赛",
@@ -4177,16 +4165,20 @@
       },
       "nodes": [
         {
-          "pID": "970011571",
-          "name": "刘腾 贺宇"
+          "pID": "970109251",
+          "name": "全场集锦"
         },
         {
-          "pID": "970010912",
-          "name": "赛场原声"
+          "pID": "970109223",
+          "name": "全场回放（刘腾、贺宇）"
         },
         {
-          "pID": "970052689",
-          "name": "智能解说"
+          "pID": "970109674",
+          "name": "全场回放"
+        },
+        {
+          "pID": "970110399",
+          "name": "全场回放"
         }
       ]
     },
@@ -4196,10 +4188,10 @@
       "title": "足总杯第二轮",
       "keyword": "12月06日01:15",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "2",
       "matchField": "佩里斯克莱伯体育场",
       "competitionName": "足总杯",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000600777/202612042120_918677_H169_1080.webp",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000600777/202612060501_519596_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2025/1/10/1000000004951064ccd7.png",
       "pkInfoTitle": "多佛竞技 vs 莱斯特城",
       "modifyTitle": "足总杯第二轮",
@@ -4209,12 +4201,8 @@
       },
       "nodes": [
         {
-          "pID": "970014238",
-          "name": "郭灿亮"
-        },
-        {
-          "pID": "970014192",
-          "name": "赛场原声"
+          "pID": "970110069",
+          "name": "全场回放（郭灿亮）"
         }
       ]
     },
@@ -4224,10 +4212,10 @@
       "title": "英超联赛",
       "keyword": "12月06日01:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "2",
       "matchField": "诺丁汉城市球场",
       "competitionName": "英超",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584144/234239_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584144/437980_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png",
       "pkInfoTitle": "诺丁汉森林 vs 布莱顿",
       "modifyTitle": "英超联赛",
@@ -4237,16 +4225,12 @@
       },
       "nodes": [
         {
-          "pID": "970010263",
-          "name": "刘焕"
+          "pID": "970110623",
+          "name": "全场集锦"
         },
         {
-          "pID": "970010234",
-          "name": "英文原声"
-        },
-        {
-          "pID": "970010208",
-          "name": "赛场原声"
+          "pID": "970111230",
+          "name": "全场回放（刘焕）"
         }
       ]
     },
@@ -4256,10 +4240,10 @@
       "title": "西甲联赛",
       "keyword": "12月06日01:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "2",
       "matchField": "情歌球场",
       "competitionName": "西甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586101/775277_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586101/116910_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/4/1/410606c8a.png",
       "pkInfoTitle": "比利亚雷亚尔 vs 皇家社会",
       "modifyTitle": "西甲联赛",
@@ -4269,12 +4253,12 @@
       },
       "nodes": [
         {
-          "pID": "970010294",
-          "name": "林梦鸽 孙雷"
+          "pID": "970110849",
+          "name": "全场集锦"
         },
         {
-          "pID": "970010330",
-          "name": "赛场原声"
+          "pID": "970109793",
+          "name": "全场回放"
         }
       ]
     },
@@ -4284,10 +4268,10 @@
       "title": "德甲联赛",
       "keyword": "12月06日01:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "2",
       "matchField": "法兰克福竞技场",
       "competitionName": "德甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000588125/306265_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000588125/159306_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/610655860.png",
       "pkInfoTitle": "法兰克福 vs 不来梅",
       "modifyTitle": "德甲联赛",
@@ -4297,12 +4281,12 @@
       },
       "nodes": [
         {
-          "pID": "970010463",
-          "name": "周楚雄"
+          "pID": "970109382",
+          "name": "全场集锦"
         },
         {
-          "pID": "970010430",
-          "name": "赛场原声"
+          "pID": "970109363",
+          "name": "全场回放（周楚雄）"
         }
       ]
     },
@@ -4312,7 +4296,7 @@
       "title": "斯诺克英锦赛半决赛：张安达 vs 吴宜泽",
       "keyword": "12月06日03:00",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/05/77VSIC62J10L.jpg",
@@ -4329,12 +4313,12 @@
           "name": "卢正浩"
         },
         {
-          "pID": "970043496",
-          "name": "AI智慧观赛"
-        },
-        {
           "pID": "969810693",
           "name": "现场原声"
+        },
+        {
+          "pID": "970043496",
+          "name": "AI智慧观赛"
         }
       ]
     },
@@ -4344,10 +4328,10 @@
       "title": "法甲联赛",
       "keyword": "12月06日03:45",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "梅纳乌球场",
       "competitionName": "法甲",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000584431/202607231425_387818_H169_1080.webp",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000584431/202612060502_584848_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/4/1/9106077d9.png",
       "pkInfoTitle": "斯特拉斯堡 vs 洛里昂",
       "modifyTitle": "法甲联赛",
@@ -4372,7 +4356,7 @@
       "title": "法甲联赛",
       "keyword": "12月06日03:45",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "路易二世球场",
       "competitionName": "法甲",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584433/380736_H169_sc.jpg",
@@ -4400,10 +4384,10 @@
       "title": "法甲联赛",
       "keyword": "12月06日03:45",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "波莱蒂德勒利斯体育场",
       "competitionName": "法甲",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000584436/202607231416_232479_H169_1080.webp",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000584436/202612060511_250797_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/4/1/9106077d9.png",
       "pkInfoTitle": "朗斯 vs 勒阿弗尔",
       "modifyTitle": "法甲联赛",
@@ -4428,7 +4412,7 @@
       "title": "意甲联赛",
       "keyword": "12月06日03:45",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "圣保罗球场",
       "competitionName": "意甲",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQOE1SHAKU.png",
@@ -4456,10 +4440,10 @@
       "title": "法甲联赛",
       "keyword": "12月06日03:45",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "让·布安体育场",
       "competitionName": "法甲",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000585110/202607241214_628515_H169_1080.webp",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000585110/202612060509_661257_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/4/1/9106077d9.png",
       "pkInfoTitle": "巴黎 vs 勒芒",
       "modifyTitle": "法甲联赛",
@@ -4484,7 +4468,7 @@
       "title": "英超联赛",
       "keyword": "12月06日04:00",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "Gtech Community Stadium",
       "competitionName": "英超",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584150/662369_H169_sc.jpg",
@@ -4524,7 +4508,7 @@
       "title": "西甲联赛",
       "keyword": "12月06日04:00",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "诺坎普球场",
       "competitionName": "西甲",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586105/572989_H169_sc.jpg",
@@ -4552,7 +4536,7 @@
       "title": "足总杯第二轮",
       "keyword": "12月06日04:00",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "弗内斯建筑协会体育场",
       "competitionName": "足总杯",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000600780/202612042119_728811_H169_1080.webp",
@@ -4911,7 +4895,7 @@
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/12/2/1000000011421062e5c0.png",
       "pkInfoTitle": "焦点战！韩国PK德国力争铜牌归属",
       "modifyTitle": "成都国际乒联混合团体世界杯3-6名、9-10名排位赛",
-      "presenters": "",
+      "presenters": "高文清 张靖松",
       "matchInfo": {
         "time": "12月06日09:30"
       },
@@ -4927,6 +4911,14 @@
         {
           "pID": "969801990",
           "name": "混采区"
+        },
+        {
+          "pID": "970102772",
+          "name": "高文清"
+        },
+        {
+          "pID": "970102680",
+          "name": "张靖松"
         }
       ]
     },
@@ -6632,6 +6624,38 @@
         {
           "pID": "970055501",
           "name": "英文原声"
+        }
+      ]
+    },
+    {
+      "mgdbId": "120000601899",
+      "pID": "970023033",
+      "title": "解锁播时任务 赢万份会员+限量周边",
+      "keyword": "12月07日08:00",
+      "sportItemId": "5",
+      "matchStatus": "0",
+      "matchField": "",
+      "competitionName": "UFC格斗马拉松",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/03/77VQQHUC4FGU.png",
+      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/11/6/1000000004131061b3d9.png",
+      "pkInfoTitle": "解锁播时任务 赢万份会员+限量周边",
+      "modifyTitle": "UFC格斗马拉松：解锁播时任务 万份会员+限量周边送不停",
+      "presenters": "",
+      "matchInfo": {
+        "time": "12月07日08:00"
+      },
+      "nodes": [
+        {
+          "pID": "970023033",
+          "name": "格斗马拉松"
+        },
+        {
+          "pID": "969324404",
+          "name": "薅羊毛攻略"
+        },
+        {
+          "pID": "969788373",
+          "name": "格斗马拉松"
         }
       ]
     },
@@ -9421,7 +9445,7 @@
       "sportItemId": "1",
       "matchStatus": "0",
       "matchField": "",
-      "competitionName": "中国传承足球明��联赛",
+      "competitionName": "中国传承足球明星联赛",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000603031/202611301718_581732_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/11/30/100000001131106c94a3.png",
       "pkInfoTitle": "上海老甲A明星足球队vs山东泰山传承足球队",
@@ -11405,7 +11429,7 @@
       "sportItemId": "1",
       "matchStatus": "0",
       "matchField": "",
-      "competitionName": "中国传���足球明星联赛",
+      "competitionName": "中国传承足球明星联赛",
       "padImg": "",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/11/30/100000001131106c94a3.png",
       "pkInfoTitle": "B组第1 vs A组第2",
