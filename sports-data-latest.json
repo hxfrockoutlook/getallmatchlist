@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-10 00:17:09",
+  "updateTime": "2026-12-10 05:23:40",
   "data": [
     {
       "mgdbId": "120000590381",
@@ -1685,6 +1685,22 @@
         {
           "pID": "970241897",
           "name": "【全场回放】一号场地（智能字幕）（二）"
+        },
+        {
+          "pID": "970245483",
+          "name": "2026BWF世界巡回赛总决赛day1一号场地全场回放（赛场原声）(二)"
+        },
+        {
+          "pID": "970245635",
+          "name": "2026BWF世界巡回赛总决赛day1一号场地全场回放（英文视角）（二）"
+        },
+        {
+          "pID": "970245791",
+          "name": "2026BWF世界巡回赛总决赛day1二号场地全场回放（赛场原声）(二)"
+        },
+        {
+          "pID": "970245794",
+          "name": "2026BWF世界巡回赛总决赛day1二号场地全场回放（英文视角）(二)"
         }
       ]
     },
@@ -1809,6 +1825,14 @@
         {
           "pID": "970240432",
           "name": "全场回放（AI智慧观赛）"
+        },
+        {
+          "pID": "970244900",
+          "name": "2026WTT香港总决赛Day1晚间场全场回放（英文解说）"
+        },
+        {
+          "pID": "970245185",
+          "name": "2026WTT香港总决赛Day1晚间场全场回放（赛场原声）"
         }
       ]
     },
@@ -1912,6 +1936,10 @@
         },
         {
           "pID": "970242683",
+          "name": "全场回放（赛场原声）"
+        },
+        {
+          "pID": "970245336",
           "name": "全场回放"
         }
       ]
@@ -1945,6 +1973,10 @@
         {
           "pID": "970242216",
           "name": "全场回放（英文解说）"
+        },
+        {
+          "pID": "970242913",
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
@@ -1991,12 +2023,8 @@
       },
       "nodes": [
         {
-          "pID": "969944042",
-          "name": "解说"
-        },
-        {
-          "pID": "969944055",
-          "name": "赛场原声"
+          "pID": "970245436",
+          "name": "全场回放"
         }
       ]
     },
@@ -2043,16 +2071,16 @@
       },
       "nodes": [
         {
+          "pID": "970240906",
+          "name": "全场集锦"
+        },
+        {
           "pID": "970242669",
-          "name": "全场回放"
+          "name": "全场回放（官方解说）"
         },
         {
           "pID": "970242705",
-          "name": "全场回放"
-        },
-        {
-          "pID": "970240906",
-          "name": "全场集锦"
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
@@ -2111,12 +2139,12 @@
           "name": "全场集锦"
         },
         {
-          "pID": "970242239",
-          "name": "全场回放（赛场原声）"
+          "pID": "970242667",
+          "name": "全场回放（官方解说）"
         },
         {
-          "pID": "970242667",
-          "name": "全场回放"
+          "pID": "970242239",
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
@@ -2327,6 +2355,10 @@
           "name": "全场回放（盛哲）"
         },
         {
+          "pID": "970242280",
+          "name": "全场回放（赛场原声）"
+        },
+        {
           "pID": "970239953",
           "name": "全场精华"
         },
@@ -2345,10 +2377,6 @@
         {
           "pID": "970239546",
           "name": "第四节"
-        },
-        {
-          "pID": "970242280",
-          "name": "全场回放"
         }
       ]
     },
@@ -2447,6 +2475,10 @@
           "name": "全场回放（侯向锋）"
         },
         {
+          "pID": "970242711",
+          "name": "全场回放（赛场原声）"
+        },
+        {
           "pID": "970240055",
           "name": "全场精华"
         },
@@ -2465,10 +2497,6 @@
         {
           "pID": "970239634",
           "name": "第四节"
-        },
-        {
-          "pID": "970242711",
-          "name": "全场回放"
         }
       ]
     },
@@ -2507,6 +2535,10 @@
           "name": "全场回放（莫俊祺）"
         },
         {
+          "pID": "970242168",
+          "name": "全场回放（赛场原声）"
+        },
+        {
           "pID": "970241364",
           "name": "全场精华"
         },
@@ -2525,10 +2557,6 @@
         {
           "pID": "970239626",
           "name": "第四节"
-        },
-        {
-          "pID": "970242168",
-          "name": "全场回放"
         }
       ]
     },
@@ -2575,40 +2603,36 @@
       },
       "nodes": [
         {
-          "pID": "970023423",
-          "name": "赛场原声"
+          "pID": "970242860",
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
     {
       "mgdbId": "120000603869",
       "pID": "970197815",
-      "title": "江俊出战、张安达轻松晋级",
+      "title": "张安达轻松晋级 江俊、常冰玉出局",
       "keyword": "12月09日21:00",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/09/78007NR68JSE.gif",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "江俊出战、张安达轻松晋级",
-      "modifyTitle": "斯诺克单局限时赛",
+      "pkInfoTitle": "张安达轻松晋级 江俊、常冰玉出局",
+      "modifyTitle": "斯诺克单局限时赛：张安达轻松晋级 江俊、常冰玉出局",
       "presenters": "朱峰立",
       "matchInfo": {
         "time": "12月09日21:00"
       },
       "nodes": [
         {
-          "pID": "970197815",
-          "name": "解说：朱峰立"
+          "pID": "970245043",
+          "name": "【全场回放】2026斯诺克单局限时赛day1晚场（朱峰立）"
         },
         {
-          "pID": "970197781",
-          "name": "现场原声"
-        },
-        {
-          "pID": "970197835",
-          "name": "AI智慧分析"
+          "pID": "970245713",
+          "name": "【全场回放】2026斯诺克单局限时赛day1晚场（赛场原声）"
         }
       ]
     },
@@ -2642,7 +2666,7 @@
       "matchStatus": "2",
       "matchField": "Arkadag Stadiony",
       "competitionName": "亚冠二级",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000590477/202608190825_529532_H169_1080.webp",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000590477/202612100015_386285_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/9/11/100000001227106e764f.png",
       "pkInfoTitle": "阿尔卡达格 vs 阿布扎比半岛",
       "modifyTitle": "亚冠二级小组赛",
@@ -2652,12 +2676,12 @@
       },
       "nodes": [
         {
-          "pID": "970242637",
-          "name": "全场回放"
+          "pID": "970245100",
+          "name": "全场集锦"
         },
         {
-          "pID": "970242643",
-          "name": "全场回放"
+          "pID": "970242637",
+          "name": "全场回放（周楚雄）"
         }
       ]
     },
@@ -2680,32 +2704,12 @@
       },
       "nodes": [
         {
+          "pID": "970245133",
+          "name": "全场集锦"
+        },
+        {
           "pID": "970242548",
           "name": "全场回放（乔迁）"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000603953",
-      "pID": "970206708",
-      "title": "荷兰海伦芬站 1",
-      "keyword": "12月09日22:35",
-      "sportItemId": "8",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "速度滑冰世界杯",
-      "padImg": "",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/11/17/100000001135106acee5.png",
-      "pkInfoTitle": "荷兰海伦芬站 1",
-      "modifyTitle": "速度滑冰世界杯",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月09日22:35"
-      },
-      "nodes": [
-        {
-          "pID": "970206708",
-          "name": "解说"
         }
       ]
     },
@@ -2715,10 +2719,10 @@
       "title": "亚冠二级小组赛",
       "keyword": "12月10日00:00",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "艾哈迈德球场",
       "competitionName": "亚冠二级",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000590473/202608190825_558428_H169_1080.webp",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000590473/202612100230_395213_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/9/11/100000001227106e764f.png",
       "pkInfoTitle": "赖扬 vs 布赖代合作",
       "modifyTitle": "亚冠二级小组赛",
@@ -2728,12 +2732,12 @@
       },
       "nodes": [
         {
-          "pID": "970017585",
-          "name": "鹿中原"
+          "pID": "970245623",
+          "name": "全场集锦"
         },
         {
-          "pID": "970017553",
-          "name": "赛场原声"
+          "pID": "970245822",
+          "name": "全场回放（鹿中原）"
         }
       ]
     },
@@ -2743,10 +2747,10 @@
       "title": "亚冠二级小组赛",
       "keyword": "12月10日00:00",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "Sultan Qaboos Sports Complex",
       "competitionName": "亚冠二级",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000590474/202608190830_447257_H169_1080.webp",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000590474/202612100230_734862_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/9/11/100000001227106e764f.png",
       "pkInfoTitle": "布赖米复兴 vs 费萨里",
       "modifyTitle": "亚冠二级小组赛",
@@ -2756,12 +2760,12 @@
       },
       "nodes": [
         {
-          "pID": "970017626",
-          "name": "洪宇青"
+          "pID": "970245722",
+          "name": "全场集锦"
         },
         {
-          "pID": "970017600",
-          "name": "赛场原声"
+          "pID": "970245538",
+          "name": "全场回放（洪宇青）"
         }
       ]
     },
@@ -2771,10 +2775,10 @@
       "title": "亚冠二级小组赛",
       "keyword": "12月10日00:00",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "纳哈扬球场",
       "competitionName": "亚冠二级",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000590475/202608190830_274116_H169_1080.webp",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000590475/202612100226_653866_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/9/11/100000001227106e764f.png",
       "pkInfoTitle": "阿布扎比统一 vs 纳萨夫",
       "modifyTitle": "亚冠二级小组赛",
@@ -2784,16 +2788,12 @@
       },
       "nodes": [
         {
-          "pID": "970017497",
-          "name": "吴子越"
+          "pID": "970245736",
+          "name": "全场集锦"
         },
         {
-          "pID": "970017485",
-          "name": "赛场原声"
-        },
-        {
-          "pID": "970026168",
-          "name": "智能解说"
+          "pID": "970245568",
+          "name": "全场回放（吴子越）"
         }
       ]
     },
@@ -2803,10 +2803,10 @@
       "title": "亚冠二级小组赛",
       "keyword": "12月10日00:00",
       "sportItemId": "1",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "巴林国家体育场",
       "competitionName": "亚冠二级",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000590476/202608190830_127902_H169_1080.webp",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000590476/202612100210_607983_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/9/11/100000001227106e764f.png",
       "pkInfoTitle": "北里法永恒 vs 科威特",
       "modifyTitle": "亚冠二级小组赛",
@@ -2816,16 +2816,12 @@
       },
       "nodes": [
         {
-          "pID": "970017441",
-          "name": "刘一臻"
+          "pID": "970245727",
+          "name": "全场集锦"
         },
         {
-          "pID": "970017426",
-          "name": "赛场原声"
-        },
-        {
-          "pID": "970026249",
-          "name": "智能解说"
+          "pID": "970245602",
+          "name": "全场回放（刘一臻）"
         }
       ]
     },
@@ -2835,10 +2831,10 @@
       "title": "西甲联赛",
       "keyword": "12月10日03:00",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "2",
       "matchField": "巴列卡斯球场",
       "competitionName": "西甲",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586158/927166_H169_sc.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000586158/462115_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/4/1/410606c8a.png",
       "pkInfoTitle": "巴列卡诺 vs 毕尔巴鄂竞技",
       "modifyTitle": "西甲联赛",
@@ -2871,29 +2867,29 @@
     },
     {
       "mgdbId": "120000603870",
-      "pID": "970197890",
-      "title": "白雨露VS吴宜泽 肖国栋出战",
+      "pID": "970197911",
+      "title": "肖国栋出战 白雨露战胜吴宜泽",
       "keyword": "12月10日03:00",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/09/78007T5HNAN1.gif",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "白雨露VS吴宜泽 肖国栋出战",
-      "modifyTitle": "斯诺克单局限时赛",
+      "pkInfoTitle": "肖国栋出战 白雨露战胜吴宜泽",
+      "modifyTitle": "斯诺克单局限时赛：肖国栋出战 白雨露战胜吴宜泽",
       "presenters": "卢正浩",
       "matchInfo": {
         "time": "12月10日03:00"
       },
       "nodes": [
         {
-          "pID": "970197890",
-          "name": "现场原声"
-        },
-        {
           "pID": "970197911",
           "name": "卢正浩"
+        },
+        {
+          "pID": "970197890",
+          "name": "现场原声"
         },
         {
           "pID": "970197953",
@@ -9778,7 +9774,7 @@
       "keyword": "12月16日19:35",
       "sportItemId": "2",
       "matchStatus": "0",
-      "matchField": "三生制药体育馆",
+      "matchField": "三生制药体���馆",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000593899/202609171326_120319_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
