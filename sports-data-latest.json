@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-18 00:18:54",
+  "updateTime": "2026-12-18 05:24:47",
   "data": [
     {
       "mgdbId": "120000603851",
@@ -2992,7 +2992,7 @@
         },
         {
           "pID": "970504391",
-          "name": "全场回放"
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
@@ -3151,6 +3151,10 @@
           "name": "全场回放（金哲豪）"
         },
         {
+          "pID": "970504198",
+          "name": "全场回放（赛场原声）"
+        },
+        {
           "pID": "970502826",
           "name": "全场精华"
         },
@@ -3169,60 +3173,68 @@
         {
           "pID": "970502339",
           "name": "第四节"
-        },
-        {
-          "pID": "970504198",
-          "name": "全场回放"
         }
       ]
     },
     {
       "mgdbId": "120000604226",
       "pID": "970485409",
-      "title": "周跃龙出战 庞俊旭晋级 江俊1-4凯伦·威尔逊",
+      "title": "周跃龙、庞俊旭晋级 江俊1-4凯伦·威尔逊",
       "keyword": "12月17日21:00",
       "sportItemId": "8",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "斯诺克",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/17/7807II1K7BTT.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "周跃龙出战 庞俊旭晋级 江俊1-4凯伦·威尔逊",
-      "modifyTitle": "斯诺克苏格兰公开赛第三轮：周跃龙出战 庞俊旭晋级 江俊1-4凯伦·威尔逊",
+      "pkInfoTitle": "周跃龙、庞俊旭晋级 江俊1-4凯伦·威尔逊",
+      "modifyTitle": "斯诺克苏格兰公开赛第三轮：周跃龙、庞俊旭晋级 江俊1-4凯伦·威尔逊",
       "presenters": "涂子轩 柏林",
       "matchInfo": {
         "time": "12月17日21:00"
       },
       "nodes": [
         {
-          "pID": "970485409",
-          "name": "解说：涂子轩"
+          "pID": "970503912",
+          "name": "26/27赛季斯诺克苏格兰公开赛第3轮回放：江俊1-4凯伦·威尔逊（柏林）"
         },
         {
-          "pID": "970315351",
-          "name": "1号桌"
+          "pID": "970504352",
+          "name": "26/27赛季斯诺克苏格兰公开赛第3轮回放：江俊1-4凯伦·威尔逊（赛场原声）"
         },
         {
-          "pID": "970315362",
-          "name": "2号桌"
+          "pID": "970505613",
+          "name": "26/27赛季斯诺克苏格兰公开赛第3轮回放：江俊1-4凯伦·威尔逊（AI观赛）"
         },
         {
-          "pID": "970315413",
-          "name": "AI智慧观赛"
+          "pID": "970508460",
+          "name": "26/27赛季斯诺克苏格兰公开赛第3轮回放：吉米·罗伯逊2-4庞俊旭（赛场原声）"
         },
         {
-          "pID": "970485275",
-          "name": "解说：柏林"
+          "pID": "970508562",
+          "name": "26/27赛季斯诺克苏格兰公开赛第3轮回放：尼尔·罗伯逊1-4马克·威廉姆斯（赛场原声）"
+        },
+        {
+          "pID": "970508595",
+          "name": "26/27赛季斯诺克苏格兰公开赛第3轮回放：尼尔·罗伯逊1-4马克·威廉姆斯（AI观赛）"
+        },
+        {
+          "pID": "970508851",
+          "name": "26/27赛季斯诺克苏格兰公开赛第3轮回放：汤姆·福德3-4周跃龙（涂子轩）"
+        },
+        {
+          "pID": "970509011",
+          "name": "26/27赛季斯诺克苏格兰公开赛第3轮回放：汤姆·福德3-4周跃龙（赛场原声）"
         }
       ]
     },
     {
       "mgdbId": "120000604425",
-      "pID": "970483079",
+      "pID": "684124100",
       "title": "19-20赛季总决赛G1 辽粤大战",
       "keyword": "12月17日21:30",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "CBA经典赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/17/7807IJI5LLEV.jpg",
@@ -3236,11 +3248,7 @@
       "nodes": [
         {
           "pID": "684124100",
-          "name": "全场回放：广东110:88辽宁（熊冰杰、郭维盛、徐咏）（50帧原画）"
-        },
-        {
-          "pID": "970483079",
-          "name": "解说"
+          "name": "全场回放（熊冰杰、郭维盛、徐咏）"
         }
       ]
     },
@@ -3271,7 +3279,7 @@
       "title": "国王杯1/16决赛",
       "keyword": "12月18日02:00",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "2",
       "matchField": "Estadi Nacional",
       "competitionName": "国王杯",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000603921/202612081445_523751_H169_1080.webp",
@@ -3299,10 +3307,10 @@
       "title": "国王杯1/16决赛",
       "keyword": "12月18日02:00",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "2",
       "matchField": "拉蒙·德卡兰萨体育场",
       "competitionName": "国王杯",
-      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000603949/202612081635_766963_H169_1080.webp",
+      "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000603949/202612180501_825189_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVCILTS5IV.png",
       "pkInfoTitle": "卡迪斯 vs 希洪竞技",
       "modifyTitle": "国王杯1/16决赛",
@@ -3312,56 +3320,52 @@
       },
       "nodes": [
         {
-          "pID": "970287588",
-          "name": "梁祥宇"
-        },
-        {
-          "pID": "970287611",
-          "name": "赛场原声"
+          "pID": "970509185",
+          "name": "全场回放（梁祥宇）"
         }
       ]
     },
     {
       "mgdbId": "120000604227",
-      "pID": "970485358",
-      "title": "吴宜泽PK张安达 赵心童VS斯佳辉",
+      "pID": "970315448",
+      "title": "吴宜泽4-0张安达 赵心童3-4斯佳辉",
       "keyword": "12月18日03:00",
       "sportItemId": "8",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "",
       "competitionName": "斯诺克",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/17/7807I2AST50U.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/18/7808DMP5HNIR.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg",
-      "pkInfoTitle": "吴宜泽PK张安达 赵心童VS斯佳辉",
-      "modifyTitle": "斯诺克苏格兰公开赛第三轮：吴宜泽PK张安达 赵心童VS斯佳辉",
-      "presenters": "秦正 朱峰立 麦特威",
+      "pkInfoTitle": "吴宜泽4-0张安达 赵心童3-4斯佳辉",
+      "modifyTitle": "斯诺克苏格兰公开赛第三轮：吴宜泽4-0张安达 赵心童3-4斯佳辉",
+      "presenters": "朱峰立 秦正 麦特威",
       "matchInfo": {
         "time": "12月18日03:00"
       },
       "nodes": [
         {
-          "pID": "970485358",
-          "name": "解说：秦正"
-        },
-        {
-          "pID": "970485302",
-          "name": "解说：朱峰立"
-        },
-        {
-          "pID": "970485285",
-          "name": "粤语解说：麦特威"
+          "pID": "970315448",
+          "name": "2号桌"
         },
         {
           "pID": "970315429",
           "name": "1号桌"
         },
         {
-          "pID": "970315448",
-          "name": "2号桌"
-        },
-        {
           "pID": "970315621",
           "name": "AI智慧观赛"
+        },
+        {
+          "pID": "970485302",
+          "name": "解说：朱峰立"
+        },
+        {
+          "pID": "970485358",
+          "name": "解说：秦正"
+        },
+        {
+          "pID": "970485285",
+          "name": "粤语解说：麦特威"
         }
       ]
     },
@@ -3371,7 +3375,7 @@
       "title": "国王杯1/16决赛",
       "keyword": "12月18日04:00",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "卡梅内斯球场",
       "competitionName": "国王杯",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000603847/384770_H169_sc.jpg",
@@ -3402,7 +3406,7 @@
       "matchStatus": "0",
       "matchField": "",
       "competitionName": "中国自行车运动协会系列赛",
-      "padImg": "",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/18/7808FU0EGC60.png",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/6/25/100000001499106b6db1.png",
       "pkInfoTitle": "环云南国际公路自行车赛-楚雄站",
       "modifyTitle": "中国自行车运动协会系列赛",
@@ -3654,7 +3658,7 @@
       "matchStatus": "0",
       "matchField": "",
       "competitionName": "滑雪系列赛",
-      "padImg": "",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/18/7808FUS0HCPG.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/1/1000000016041061e3fd.png",
       "pkInfoTitle": "全国自由式滑雪空中技巧青少年锦标赛",
       "modifyTitle": "全国自由式滑雪空中技巧青少年锦标赛",
@@ -3910,7 +3914,7 @@
       "matchStatus": "0",
       "matchField": "",
       "competitionName": "全国乒乓球锦标赛",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/17/7807IG5K69I0.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/18/7808CNSOOS51.jpg",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PDJPIETN.png",
       "pkInfoTitle": "周雨、黄友皓单打冲正赛",
       "modifyTitle": "全国乒乓球锦标赛男女团1/4决赛、男女单资格赛第3轮",
@@ -5983,7 +5987,7 @@
       "competitionName": "全国青少年三大球运动会",
       "padImg": "",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PNIL2R9B.png",
-      "pkInfoTitle": "男足 U16/5-6��",
+      "pkInfoTitle": "男足 U16/5-6名",
       "modifyTitle": "全国青少年三大球运动会",
       "presenters": "",
       "matchInfo": {
@@ -8584,7 +8588,7 @@
       "keyword": "12月21日01:30",
       "sportItemId": "1",
       "matchStatus": "0",
-      "matchField": "门迪佐洛萨��场",
+      "matchField": "门迪佐洛萨球场",
       "competitionName": "西甲",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000586093/202607311017_337443_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/4/1/410606c8a.png",
