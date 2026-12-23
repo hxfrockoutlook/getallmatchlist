@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-24 00:15:21",
+  "updateTime": "2026-12-24 05:22:52",
   "data": [
     {
       "mgdbId": "120000604505",
@@ -682,7 +682,7 @@
         },
         {
           "pID": "970660651",
-          "name": "全场回放（王冠证、殷��玉）"
+          "name": "全场回放（王冠证、殷文玉）"
         },
         {
           "pID": "970660507",
@@ -1961,6 +1961,14 @@
         {
           "pID": "970704334",
           "name": "全场集锦"
+        },
+        {
+          "pID": "970706510",
+          "name": "全场回放（官方解说）"
+        },
+        {
+          "pID": "970706107",
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
@@ -1987,12 +1995,12 @@
           "name": "全场集锦"
         },
         {
-          "pID": "970705004",
-          "name": "全场回放（赛场原声）"
+          "pID": "970705159",
+          "name": "全场回放（官方解说）"
         },
         {
-          "pID": "970705159",
-          "name": "全场回放"
+          "pID": "970705004",
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
@@ -2128,7 +2136,7 @@
         },
         {
           "pID": "970702571",
-          "name": "全场回放（赛场原声）"
+          "name": "全场回放（赛场��声）"
         },
         {
           "pID": "970702390",
@@ -2191,6 +2199,10 @@
           "name": "全场回放（刘时）"
         },
         {
+          "pID": "970705101",
+          "name": "全场回放（赛场原声）"
+        },
+        {
           "pID": "970703506",
           "name": "全场精华"
         },
@@ -2209,10 +2221,6 @@
         {
           "pID": "970702072",
           "name": "第四节"
-        },
-        {
-          "pID": "970705101",
-          "name": "全场回放"
         }
       ]
     },
@@ -2249,6 +2257,10 @@
         {
           "pID": "970703080",
           "name": "全场回放（侯向锋）"
+        },
+        {
+          "pID": "970705936",
+          "name": "全场回放（赛场原声）"
         },
         {
           "pID": "970704189",
@@ -2542,11 +2554,11 @@
     },
     {
       "mgdbId": "120000604491",
-      "pID": "970544474",
+      "pID": "729509894",
       "title": "21-22赛季半决赛G2 辽粤大战",
       "keyword": "12月23日21:30",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "CBA经典赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/23/780D14JHCV0Q.jpg",
@@ -2560,17 +2572,13 @@
       "nodes": [
         {
           "pID": "729509894",
-          "name": "21/22赛季CBA季后赛半决赛G2全场回放：辽宁vs广东（杨健、刘铁、拜月宁）"
-        },
-        {
-          "pID": "970544474",
-          "name": "解说"
+          "name": "全场回放（杨健、刘铁、拜月宁）"
         }
       ]
     },
     {
       "mgdbId": "300000002748",
-      "pID": "970654683",
+      "pID": "970704036",
       "title": "《球你别说了》聊NBA扩军",
       "sportItemId": "2",
       "matchStatus": "2",
@@ -2586,30 +2594,6 @@
         {
           "pID": "970704036",
           "name": "全场回放"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000604620",
-      "pID": "970694860",
-      "title": "韩国首尔站 25分钟版",
-      "keyword": "12月24日00:37",
-      "sportItemId": "8",
-      "matchStatus": "0",
-      "matchField": "",
-      "competitionName": "短道速滑世界巡回赛",
-      "padImg": "",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/10/29/100000001571106812a8.png",
-      "pkInfoTitle": "韩国首尔站 25分钟版",
-      "modifyTitle": "短道速滑世界巡回赛",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月24日00:37"
-      },
-      "nodes": [
-        {
-          "pID": "970694860",
-          "name": "解说"
         }
       ]
     },
@@ -3476,7 +3460,7 @@
     {
       "mgdbId": "120000604115",
       "pID": "970286329",
-      "title": "男篮 ���牌赛 湖南vs辽宁",
+      "title": "男篮 铜牌赛 湖南vs辽宁",
       "keyword": "12月24日16:30",
       "sportItemId": "4",
       "matchStatus": "0",
@@ -4530,7 +4514,7 @@
       "padImg": "",
       "competitionLogo": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PNIL2R9B.png",
       "pkInfoTitle": "男足 U18 1-4名排位赛",
-      "modifyTitle": "全国青少年三大球运动会",
+      "modifyTitle": "全国青少���三大球运动会",
       "presenters": "",
       "matchInfo": {
         "time": "12月25日19:00"
@@ -8201,7 +8185,7 @@
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000593909/202609171328_767212_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
-      "pkInfoTitle": "四川锦城vs北京首钢",
+      "pkInfoTitle": "四川锦城vs北京���钢",
       "modifyTitle": "CBA常规赛第19轮",
       "presenters": "邵化谦 季孟年 字诚 刘芳宇",
       "matchInfo": {
@@ -8262,7 +8246,7 @@
         },
         {
           "pID": "970688885",
-          "name": "周���"
+          "name": "��赫"
         }
       ]
     },
