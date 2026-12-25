@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-26 00:16:01",
+  "updateTime": "2026-12-26 05:22:17",
   "data": [
     {
       "mgdbId": "120000588595",
@@ -350,7 +350,7 @@
         },
         {
           "pID": "970720912",
-          "name": "全场回放（英文原声）"
+          "name": "全场回���（英文原声）"
         },
         {
           "pID": "970711362",
@@ -781,7 +781,7 @@
     {
       "mgdbId": "120000588608",
       "pID": "970725045",
-      "title": "NBA常规赛",
+      "title": "NBA常��赛",
       "keyword": "12月24日11:00",
       "sportItemId": "2",
       "matchStatus": "2",
@@ -2185,6 +2185,18 @@
         {
           "pID": "970767579",
           "name": "【入场仪式】2026WTCC26网球超级杯入场仪式回放"
+        },
+        {
+          "pID": "970774759",
+          "name": "2026WTCC26网球超级杯女子单打回放：王曦雨3-0赫瓦林斯卡（房朕、韩馨蕴）"
+        },
+        {
+          "pID": "970774902",
+          "name": "2026WTCC26网球超级杯Day1全场回放（房朕、韩馨蕴）"
+        },
+        {
+          "pID": "970775026",
+          "name": "2026WTCC26网球超级杯Day1全场回放（赛场原声）"
         }
       ]
     },
@@ -2355,6 +2367,14 @@
         {
           "pID": "970773267",
           "name": "全场集锦"
+        },
+        {
+          "pID": "970774842",
+          "name": "全场回放（官方解说）"
+        },
+        {
+          "pID": "970774978",
+          "name": "全场回放"
         }
       ]
     },
@@ -2461,8 +2481,8 @@
       },
       "nodes": [
         {
-          "pID": "970623713",
-          "name": "赛场原声"
+          "pID": "970774894",
+          "name": "2026浙江省城市篮球联赛1/4决赛第2轮全场回放：富阳VS永康（赛场原声）"
         }
       ]
     },
@@ -2559,6 +2579,10 @@
         {
           "pID": "970772519",
           "name": "全场回放（洪超）"
+        },
+        {
+          "pID": "970773946",
+          "name": "全场回放（赛场原声）"
         },
         {
           "pID": "970772539",
@@ -2805,6 +2829,10 @@
           "name": "全场回放（荣浩达）"
         },
         {
+          "pID": "970772986",
+          "name": "全场回放（赛场原声）"
+        },
+        {
           "pID": "970772954",
           "name": "全场精华"
         },
@@ -2823,10 +2851,6 @@
         {
           "pID": "970771811",
           "name": "第四节"
-        },
-        {
-          "pID": "970772986",
-          "name": "全场回放"
         }
       ]
     },
@@ -2892,11 +2916,11 @@
     },
     {
       "mgdbId": "120000604497",
-      "pID": "970544636",
+      "pID": "910805202",
       "title": "中国篮球放映室：2023-2024赛季半决赛G3 辽粤大战",
       "keyword": "12月25日21:30",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "CBA经典赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/24/780DS6BFVLM3.jpg",
@@ -2910,11 +2934,7 @@
       "nodes": [
         {
           "pID": "910805202",
-          "name": "23/24赛季CBA季后赛半决赛G3全场回放：广东vs辽宁（连睿、周鹏、杨健、陈正昊）（50帧原画）"
-        },
-        {
-          "pID": "970544636",
-          "name": "解说"
+          "name": "全场回放（连睿、周鹏、杨健、陈正昊）"
         }
       ]
     },
@@ -2940,39 +2960,15 @@
       ]
     },
     {
-      "mgdbId": "120000604662",
-      "pID": "970764492",
-      "title": "加拿大温哥华站 25分钟版",
-      "keyword": "12月26日00:37",
-      "sportItemId": "11",
-      "matchStatus": "0",
-      "matchField": "",
-      "competitionName": "短道速滑世界巡回赛",
-      "padImg": "",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/10/29/100000001571106812a8.png",
-      "pkInfoTitle": "加拿大温哥华站 25分钟版",
-      "modifyTitle": "短道速滑世界巡回赛",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月26日00:37"
-      },
-      "nodes": [
-        {
-          "pID": "970764492",
-          "name": "解说"
-        }
-      ]
-    },
-    {
       "mgdbId": "120000590122",
-      "pID": "970520527",
+      "pID": "970775793",
       "title": "NBA常规赛",
       "keyword": "12月26日01:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "2",
       "matchField": "麦迪逊广场花园",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/25/780ERBGUBJ0H.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/26/780FM6OPL0HO.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "马刺VS尼克斯",
       "modifyTitle": "NBA常规赛",
@@ -2982,16 +2978,32 @@
       },
       "nodes": [
         {
-          "pID": "970520527",
-          "name": "刘圳展 郭维盛 徐咏"
+          "pID": "970775793",
+          "name": "全场集锦"
         },
         {
-          "pID": "970520591",
-          "name": "王晓晨"
+          "pID": "970775764",
+          "name": "全场回放（刘圳展、郭维盛、徐咏、王羽希）"
         },
         {
-          "pID": "970520749",
-          "name": "英文原声"
+          "pID": "970775943",
+          "name": "全场回放（王晓晨）"
+        },
+        {
+          "pID": "970775098",
+          "name": "第一节"
+        },
+        {
+          "pID": "970775198",
+          "name": "第二节"
+        },
+        {
+          "pID": "970775326",
+          "name": "第三节"
+        },
+        {
+          "pID": "970775495",
+          "name": "第四节"
         }
       ]
     },
@@ -3001,7 +3013,7 @@
       "title": "NBA常规赛",
       "keyword": "12月26日03:30",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "TD彼岸花园",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/25/780ERBH9RU4K.jpg",
@@ -6786,7 +6798,7 @@
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000588627/202608140522_530784_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
-      "pkInfoTitle": "森林���VS勇士",
+      "pkInfoTitle": "森林狼VS勇士",
       "modifyTitle": "NBA常规赛",
       "presenters": "刘圳展 于德豪 徐咏 拜月宁",
       "matchInfo": {
@@ -6823,7 +6835,7 @@
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000588628/202608140522_541785_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "灰熊VS湖人",
-      "modifyTitle": "NBA常规赛",
+      "modifyTitle": "NBA常规���",
       "presenters": "孙博 马健 周赫",
       "matchInfo": {
         "time": "12月28日10:00"
@@ -7326,7 +7338,7 @@
       "competitionName": "中国围棋甲级联赛",
       "padImg": "",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/5/27/100000001472106214f8.png",
-      "pkInfoTitle": "围甲总��赛第四轮",
+      "pkInfoTitle": "围甲总决赛第四轮",
       "modifyTitle": "围甲总决赛第四轮",
       "presenters": "",
       "matchInfo": {
@@ -7345,7 +7357,7 @@
       "keyword": "12月29日19:35",
       "sportItemId": "2",
       "matchStatus": "0",
-      "matchField": "龙华文体中心综合馆",
+      "matchField": "龙华文体中心综合���",
       "competitionName": "CBA",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000593914/202609171328_326227_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png",
@@ -8204,6 +8216,10 @@
         {
           "pID": "970733044",
           "name": "智能解说"
+        },
+        {
+          "pID": "970691756",
+          "name": "英���原声"
         }
       ]
     },
@@ -8618,7 +8634,7 @@
     {
       "mgdbId": "120000600688",
       "pID": "970205799",
-      "title": "WCBA常规赛A��",
+      "title": "WCBA常规赛A组",
       "keyword": "12月31日19:30",
       "sportItemId": "2",
       "matchStatus": "0",
