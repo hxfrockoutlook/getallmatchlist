@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2026-12-30 00:15:51",
+  "updateTime": "2026-12-30 05:22:05",
   "data": [
     {
       "mgdbId": "120000590436",
@@ -1065,7 +1065,7 @@
       "competitionName": "西甲希望之星",
       "padImg": "https://img.cmvideo.cn/publish/nryy-image/output/ai_gc/11005/120000604587/202612221100_249566_H169_1080.webp",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/27/1000000016151068a322.png",
-      "pkInfoTitle": "尤文图斯vs国���米兰",
+      "pkInfoTitle": "尤文图斯vs国际米兰",
       "modifyTitle": "西甲希望之星",
       "presenters": "",
       "matchInfo": {
@@ -1830,7 +1830,7 @@
       "competitionName": "西甲希望之星",
       "padImg": "",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/12/27/1000000016151068a322.png",
-      "pkInfoTitle": "西班牙人vs皇���贝蒂斯",
+      "pkInfoTitle": "西班牙人vs皇家贝蒂斯",
       "modifyTitle": "西甲希望之星1/4决赛",
       "presenters": "",
       "matchInfo": {
@@ -2438,7 +2438,7 @@
     },
     {
       "mgdbId": "120000595588",
-      "pID": "970873045",
+      "pID": "970892591",
       "title": "东亚超级联赛B组常规赛",
       "keyword": "12月29日20:00",
       "sportItemId": "2",
@@ -2468,17 +2468,17 @@
         },
         {
           "pID": "970893946",
-          "name": "全场回放"
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
     {
       "mgdbId": "120000604702",
-      "pID": "970815795",
+      "pID": "910457007",
       "title": "2023-2024赛季半决赛G2 辽粤大战",
       "keyword": "12月29日21:30",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "CBA经典赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/28/780HH1K97MKD.png",
@@ -2492,11 +2492,7 @@
       "nodes": [
         {
           "pID": "910457007",
-          "name": "23/24赛季CBA季后赛半决赛G2全场回放：辽宁vs广东（杨健、李根、孙铭徽、金佳悦）（50帧原画）"
-        },
-        {
-          "pID": "970815795",
-          "name": "解说"
+          "name": "全场回放（杨健、李根、孙铭徽、金佳悦）"
         }
       ]
     },
@@ -2522,84 +2518,12 @@
       ]
     },
     {
-      "mgdbId": "120000604726",
-      "pID": "970853662",
-      "title": "日本带广站 25分钟版",
-      "keyword": "12月29日23:35",
-      "sportItemId": "11",
-      "matchStatus": "2",
-      "matchField": "",
-      "competitionName": "速度滑冰世界杯",
-      "padImg": "",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2023/11/17/100000001135106acee5.png",
-      "pkInfoTitle": "日本带广站 25分钟版",
-      "modifyTitle": "速度滑冰世界杯",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月29日23:35"
-      },
-      "nodes": [
-        {
-          "pID": "970853662",
-          "name": "解说"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000604828",
-      "pID": "970886578",
-      "title": "顶级赛事-围棋",
-      "keyword": "12月30日00:05",
-      "sportItemId": "11",
-      "matchStatus": "1",
-      "matchField": "",
-      "competitionName": "中国围棋协会系列赛事",
-      "padImg": "",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/7/3/10000000150510690cba.png",
-      "pkInfoTitle": "顶级赛事-围棋",
-      "modifyTitle": "中国围棋协会系列赛事",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月30日00:05"
-      },
-      "nodes": [
-        {
-          "pID": "970886578",
-          "name": "解说"
-        }
-      ]
-    },
-    {
-      "mgdbId": "120000604827",
-      "pID": "970885703",
-      "title": "中国上海站 25分钟版",
-      "keyword": "12月30日00:38",
-      "sportItemId": "11",
-      "matchStatus": "0",
-      "matchField": "",
-      "competitionName": "短道速滑世界巡回赛",
-      "padImg": "",
-      "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2026/10/29/100000001571106812a8.png",
-      "pkInfoTitle": "中国上海站 25分钟版",
-      "modifyTitle": "短道速滑世界巡回赛",
-      "presenters": "",
-      "matchInfo": {
-        "time": "12月30日00:38"
-      },
-      "nodes": [
-        {
-          "pID": "970885703",
-          "name": "解说"
-        }
-      ]
-    },
-    {
       "mgdbId": "120000604600",
       "pID": "970657700",
       "title": "巴黎圣日耳曼vs尤文图斯",
       "keyword": "12月30日02:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "西甲希望之星",
       "padImg": "",
@@ -2612,8 +2536,8 @@
       },
       "nodes": [
         {
-          "pID": "970657700",
-          "name": "清流播出"
+          "pID": "970899040",
+          "name": "全场回放"
         }
       ]
     },
@@ -2623,7 +2547,7 @@
       "title": "英超联赛",
       "keyword": "12月30日03:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "托特纳姆热刺球场",
       "competitionName": "英超",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584103/850025_H169_sc.jpg",
@@ -2663,7 +2587,7 @@
       "title": "英超联赛",
       "keyword": "12月30日03:30",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "金斯顿通信球场",
       "competitionName": "英超",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584107/342710_H169_sc.jpg",
@@ -2699,7 +2623,7 @@
       "title": "英超联赛",
       "keyword": "12月30日04:15",
       "sportItemId": "1",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "Hill Dickinson Stadium",
       "competitionName": "英超",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584109/726835_H169_sc.jpg",
@@ -3702,7 +3626,7 @@
       "keyword": "12月31日03:30",
       "sportItemId": "1",
       "matchStatus": "0",
-      "matchField": "圣詹姆斯公园���场",
+      "matchField": "圣詹姆斯公园球场",
       "competitionName": "英超",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/120000584104/287441_H169_sc.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png",
