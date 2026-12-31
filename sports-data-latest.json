@@ -1,6 +1,6 @@
 {
   "success": true,
-  "updateTime": "2027-01-01 00:16:41",
+  "updateTime": "2027-01-01 05:23:15",
   "data": [
     {
       "mgdbId": "120000604600",
@@ -2205,7 +2205,7 @@
     },
     {
       "mgdbId": "120000604706",
-      "pID": "970815808",
+      "pID": "729348919",
       "title": "2021-2022赛季半决赛G1 辽粤大战",
       "keyword": "12月31日13:00",
       "sportItemId": "2",
@@ -2253,7 +2253,7 @@
     },
     {
       "mgdbId": "120000604707",
-      "pID": "970815813",
+      "pID": "729509894",
       "title": "2021-2022赛季半决赛G2 辽粤大战",
       "keyword": "12月31日15:30",
       "sportItemId": "2",
@@ -2409,15 +2409,15 @@
       "nodes": [
         {
           "pID": "970969324",
-          "name": "26/27赛季WCBA常规赛A组第17轮全场集锦：合肥文旅vs山西竹叶青酒"
+          "name": "全场集锦"
         },
         {
           "pID": "970972050",
-          "name": "全场回放"
+          "name": "全场回放（官方解说）"
         },
         {
           "pID": "970972153",
-          "name": "全场回放"
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
@@ -2441,11 +2441,11 @@
       "nodes": [
         {
           "pID": "970969278",
-          "name": "26/27赛季WCBA常规赛A组第17轮全场集锦：大连文体旅vs武汉盛帆黄鹤"
+          "name": "全场集锦"
         },
         {
           "pID": "970970891",
-          "name": "全场回放"
+          "name": "全场回放（赛场原声）"
         }
       ]
     },
@@ -2469,7 +2469,7 @@
       "nodes": [
         {
           "pID": "970968597",
-          "name": "26/27赛季WCBA常规赛A组第17轮全场集锦：河南豫光金铅vs上海浦发银行"
+          "name": "全场集锦"
         },
         {
           "pID": "970970740",
@@ -2560,14 +2560,6 @@
       },
       "nodes": [
         {
-          "pID": "970971124",
-          "name": "【球星高光】敢拼善射！胡明轩4记三分得23分率广东主场复仇辽宁"
-        },
-        {
-          "pID": "970970932",
-          "name": "【球星高光】制霸篮下！焦泊乔统治攻防两端砍17+5终结辽宁连胜"
-        },
-        {
           "pID": "970967764",
           "name": "全场集锦"
         },
@@ -2592,6 +2584,10 @@
           "name": "全场回放（哈秋）"
         },
         {
+          "pID": "970971953",
+          "name": "全场回放（赛场原声）"
+        },
+        {
           "pID": "970969806",
           "name": "全场精华"
         },
@@ -2610,24 +2606,16 @@
         {
           "pID": "970969342",
           "name": "第四节"
-        },
-        {
-          "pID": "970971858",
-          "name": "全场回放"
-        },
-        {
-          "pID": "970971953",
-          "name": "全场回放"
         }
       ]
     },
     {
       "mgdbId": "120000604708",
-      "pID": "970815825",
+      "pID": "729654006",
       "title": "2021-2022赛季半决赛G3 辽粤大战",
       "keyword": "12月31日21:30",
       "sportItemId": "2",
-      "matchStatus": "1",
+      "matchStatus": "2",
       "matchField": "",
       "competitionName": "CBA经典赛事",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/30/780JAHH40I1L.png",
@@ -2640,14 +2628,14 @@
       },
       "nodes": [
         {
-          "pID": "970815825",
-          "name": "解说"
+          "pID": "729654006",
+          "name": "21/22赛季CBA季后赛半决赛G3全场回放：辽宁vs广东（杨健、杨毅、佳依）"
         }
       ]
     },
     {
       "mgdbId": "300000002772",
-      "pID": "970851169",
+      "pID": "970971001",
       "title": "《球你别说了》四川再赢球！CBA升降级再盘点！",
       "sportItemId": "2",
       "matchStatus": "2",
@@ -2661,21 +2649,21 @@
       "matchInfo": {},
       "nodes": [
         {
-          "pID": "970851169",
-          "name": "拜月宁 贾磊 郭维盛"
+          "pID": "970971001",
+          "name": "全场回放"
         }
       ]
     },
     {
       "mgdbId": "120000588649",
-      "pID": "970758579",
+      "pID": "970974849",
       "title": "NBA常规赛",
       "keyword": "01月01日02:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "2",
       "matchField": "光谱中心",
       "competitionName": "NBA",
-      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/31/780K8QEEL87T.jpg",
+      "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2027/01/01/7FSNEUBBQLQ1.jpg",
       "competitionLogo": "https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png",
       "pkInfoTitle": "马刺VS黄蜂",
       "modifyTitle": "NBA常规赛",
@@ -2685,16 +2673,32 @@
       },
       "nodes": [
         {
-          "pID": "970758579",
-          "name": "王凯"
+          "pID": "970975672",
+          "name": "全场集锦"
         },
         {
-          "pID": "970758498",
-          "name": "王晓晨"
+          "pID": "970975557",
+          "name": "全场回放（王凯）"
         },
         {
-          "pID": "970758463",
-          "name": "英文原声"
+          "pID": "970975548",
+          "name": "全场回放（王晓晨）"
+        },
+        {
+          "pID": "970974453",
+          "name": "第一节"
+        },
+        {
+          "pID": "970974824",
+          "name": "第二节"
+        },
+        {
+          "pID": "970975013",
+          "name": "第三节"
+        },
+        {
+          "pID": "970975425",
+          "name": "第四节"
         }
       ]
     },
@@ -2704,7 +2708,7 @@
       "title": "NBA常规赛",
       "keyword": "01月01日04:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "火箭信贷球馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/31/780K8QI2RS5I.jpg",
@@ -2721,6 +2725,14 @@
           "name": "姜帆"
         },
         {
+          "pID": "970758826",
+          "name": "同播雄鹿vs老鹰"
+        },
+        {
+          "pID": "970759250",
+          "name": "同播魔术vs步行者"
+        },
+        {
           "pID": "970758913",
           "name": "英文原声"
         }
@@ -2732,7 +2744,7 @@
       "title": "NBA常规赛",
       "keyword": "01月01日04:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "州立农业球馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/31/780K8QLE7BOQ.jpg",
@@ -2749,6 +2761,14 @@
           "name": "金哲豪"
         },
         {
+          "pID": "970759094",
+          "name": "同播快船vs骑士"
+        },
+        {
+          "pID": "970759250",
+          "name": "同播魔术vs步行者"
+        },
+        {
           "pID": "970758811",
           "name": "英文原声"
         }
@@ -2760,7 +2780,7 @@
       "title": "NBA常规赛",
       "keyword": "01月01日04:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "盖恩布里奇体育馆",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/31/780K8QQHGBR5.jpg",
@@ -2777,6 +2797,14 @@
           "name": "罗森"
         },
         {
+          "pID": "970759094",
+          "name": "同播快船vs骑士"
+        },
+        {
+          "pID": "970758826",
+          "name": "同播雄鹿vs老鹰"
+        },
+        {
           "pID": "970759201",
           "name": "英文原声"
         }
@@ -2788,7 +2816,7 @@
       "title": "NBA常规赛",
       "keyword": "01月01日05:00",
       "sportItemId": "2",
-      "matchStatus": "0",
+      "matchStatus": "1",
       "matchField": "標靶中心",
       "competitionName": "NBA",
       "padImg": "https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/31/780K8QTO5QGR.jpg",
@@ -5887,10 +5915,6 @@
         {
           "pID": "970956343",
           "name": "赛场原声"
-        },
-        {
-          "pID": "970956322",
-          "name": "郭���昊"
         }
       ]
     },
